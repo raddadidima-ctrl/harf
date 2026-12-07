@@ -435,14 +435,22 @@ li::marker{color:var(--gold)}
 .empty{color:var(--mute);margin:0}
 .lnk{background:none;border:0;color:var(--mute);text-decoration:underline;margin-top:14px;padding:0;min-height:44px;font-size:14px}
 
+.brand{text-decoration:none;color:#fff}
+.homeb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 18px;border-radius:999px;background:#fff;color:var(--lap);font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.homeb[hidden]{display:none}
+.homeb:hover{background:var(--gold2)}
+@media(max-width:520px){.homeb span{display:none}.homeb{padding:6px 12px}}
+@media(max-width:560px){.top{gap:8px;padding:8px 10px}#fsBtn{display:none}.brand{font-size:18px;gap:8px;overflow:hidden}.brand small{display:none}.brand .mk{width:38px;height:38px;font-size:26px}.idxb{padding:8px 14px}.fsb{width:40px;height:40px}}
+
 </style>
 </head>
 <body>
 
 <canvas id="snow" aria-hidden="true"></canvas>
 <header class="top">
-  <div class="brand"><span class="mk" aria-hidden="true">ب</span><span>على ضفاف الحرف<small>العربية عبر الزمن</small></span></div>
+  <a class="brand" href="#welcome" title="الصفحة الرئيسية"><span class="mk" aria-hidden="true">ب</span><span>على ضفاف الحرف<small>العربية عبر الزمن</small></span></a>
   <nav class="bank" id="bank" aria-label="المحطات"></nav>
+  <a class="homeb" id="homeBtn" href="#welcome" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h5v-6h3v6h5V9"/></svg><span>الرئيسية</span></a>
   <button class="fsb" id="snowBtn" aria-pressed="true" aria-label="إيقاف الثلج" title="الثلج">❄</button>
   <button class="fsb" id="fsBtn" aria-label="ملء الشاشة" title="ملء الشاشة للعرض على الشاشة الكبيرة">⛶</button>
   <button class="idxb" id="idxOpen" aria-haspopup="dialog">الفهرس</button>
@@ -853,6 +861,7 @@ function show(i, dir) {
   $('#prev').disabled = i === 0; $('#next').disabled = i === ST.length - 1;
   $('#prev').style.visibility = i === 0 ? 'hidden' : ''; $('#next').style.visibility = i === ST.length - 1 ? 'hidden' : '';
   $('#pos').textContent = `${ST[i][1]} · ${i + 1} من ${ST.length}`;
+  $('#homeBtn').hidden = i === 0;
   if (location.hash !== '#' + ST[i][0]) history.replaceState(null, '', '#' + ST[i][0]);
   window.scrollTo({ top: 0 });
   requestAnimationFrame(() => placeAbu(el));
