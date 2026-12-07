@@ -442,6 +442,62 @@ li::marker{color:var(--gold)}
 @media(max-width:520px){.homeb span{display:none}.homeb{padding:6px 12px}}
 @media(max-width:560px){.top{gap:8px;padding:8px 10px}#fsBtn{display:none}.brand{font-size:18px;gap:8px;overflow:hidden}.brand small{display:none}.brand .mk{width:38px;height:38px;font-size:26px}.idxb{padding:8px 14px}.fsb{width:40px;height:40px}}
 
+/* الدليل والرواية */
+.think{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:14px;margin-top:clamp(26px,4vw,42px)}
+@media(max-width:900px){.think{grid-template-columns:minmax(0,1fr)}}
+.tcol,.tq{border-radius:24px;padding:18px 20px;box-shadow:var(--sh)}
+.tcol span{display:inline-block;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.tcol p{margin:0}
+.tcol.ev{background:#fff;border:1px solid var(--line);border-top:5px solid #1F9D63}.tcol.ev span{background:#E6F6EE;color:#17774A}
+.tcol.tr{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold)}.tcol.tr span{background:#FFF3D6;color:#8A6410}
+.tq{position:relative;background:radial-gradient(120% 140% at 90% 0%,var(--lap3),var(--lap));color:#E7ECFF;overflow:hidden}
+.tq::after{content:"؟";position:absolute;inset-inline-end:14px;bottom:-30px;font-family:Amiri,serif;font-size:150px;color:var(--gold);opacity:.14}
+.tq b{display:block;color:var(--gold2);font-family:Amiri,serif;font-size:1.35em}
+.tq p{margin:4px 0 8px;font-size:1.05em;position:relative;z-index:1}
+.tq details{position:relative;z-index:1}
+.tq summary{cursor:pointer;color:var(--gold2);font-weight:700;font-size:14px}
+.tq details p{background:rgba(255,255,255,.08);border-radius:14px;padding:10px 14px;margin-top:8px;font-size:15px}
+/* المرشد */
+.gfab{position:fixed;left:16px;bottom:88px;z-index:40;display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--lap3),var(--lap));color:#fff;border:1px solid rgba(226,185,91,.5);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:0 14px 30px rgba(10,26,74,.35);font-weight:700}
+.gav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--gold2),var(--gold));color:var(--lap);font-family:Amiri,serif;font-size:24px;line-height:1;padding-bottom:4px;flex:none;animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 8px rgba(226,185,91,.18)}}
+@media(max-width:600px){.gfab .gtx{display:none}.gfab{padding:6px}}
+.gpn{position:fixed;left:16px;bottom:148px;z-index:45;width:min(400px,calc(100vw - 32px));height:min(540px,calc(100vh - 220px));background:#fff;border-radius:26px;box-shadow:0 30px 70px rgba(10,26,74,.35);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+.gpn[hidden]{display:none}
+.ghd{display:flex;align-items:center;gap:12px;background:radial-gradient(120% 160% at 90% 0%,var(--lap3),var(--lap));color:#fff;padding:12px 14px}
+.ghd b{display:block;font-family:Amiri,serif;font-size:20px;color:var(--gold2)}
+.ghd small{font-size:12px;opacity:.85}
+.ghd div{flex:1}
+.gx{background:rgba(255,255,255,.12);border:0;border-radius:12px;width:40px;height:40px;color:#fff;font-size:20px}
+.gms{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#F6F9FD}
+.gm{max-width:86%;padding:10px 14px;border-radius:18px;line-height:1.75;font-size:15.5px}
+.gm.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-start-start-radius:6px}
+.gm.me{align-self:flex-end;background:var(--lap);color:#fff;border-start-end-radius:6px}
+.ggo{display:inline-block;margin-top:6px;color:var(--lap2);font-weight:700;text-decoration:none}
+.gch{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-top:1px solid var(--line)}
+.gch button{flex:none;border:1px solid #D5E0EE;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.gfm{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.gfm input{flex:1;min-height:46px;border-radius:999px;border:1.5px solid #D5E0EE;padding:6px 16px;font:500 16px 'IBM Plex Sans Arabic',sans-serif}
+.gfm .btn{min-height:46px;padding:6px 18px}
+/* الإنجازات */
+.xpb{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(226,185,91,.5);border-radius:999px;min-height:44px;padding:4px 14px;color:var(--gold2);font-weight:700}
+.xpb span{color:var(--gold)}
+.bdg{position:fixed;inset:0;z-index:55;background:rgba(6,12,36,.55);backdrop-filter:blur(4px);display:grid;place-items:center;padding:16px}
+.bdg[hidden]{display:none}
+.bpn{width:min(760px,100%);max-height:86vh;overflow:auto;background:#fff;border-radius:28px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;padding:16px}
+.bd{border:1px solid var(--line);border-radius:20px;padding:14px;text-align:center;background:#F6F9FD;opacity:.55;filter:grayscale(1)}
+.bd.on{opacity:1;filter:none;background:#fff;box-shadow:var(--sh);border-color:#EAD9A8}
+.bd i{display:block;font-style:normal;font-size:34px;color:var(--gold)}
+.bd b{display:block;font-family:Amiri,serif;font-size:1.2em;color:var(--lap)}
+.bd small{color:var(--mute);font-size:13px}
+.toast{position:fixed;top:86px;left:50%;transform:translate(-50%,-20px);z-index:70;background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--lap);font-weight:700;border-radius:999px;padding:10px 22px;box-shadow:0 14px 30px rgba(226,185,91,.45);opacity:0;pointer-events:none;transition:.35s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* الاستماع */
+.say{position:absolute;inset-inline-end:18px;bottom:16px;z-index:2;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;min-height:40px}
+.say.on{background:var(--gold);color:var(--lap)}
+@media(max-width:560px){.say{position:static;margin-top:8px}.sh{flex-wrap:wrap}.xpb b{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -451,6 +507,7 @@ li::marker{color:var(--gold)}
   <a class="brand" href="#welcome" title="الصفحة الرئيسية"><span class="mk" aria-hidden="true">ب</span><span>على ضفاف الحرف<small>العربية عبر الزمن</small></span></a>
   <nav class="bank" id="bank" aria-label="المحطات"></nav>
   <a class="homeb" id="homeBtn" href="#welcome" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h5v-6h3v6h5V9"/></svg><span>الرئيسية</span></a>
+  <button class="xpb" id="xpBtn" aria-label="الإنجازات"><span>★</span><b id="xpN">0</b></button>
   <button class="fsb" id="snowBtn" aria-pressed="true" aria-label="إيقاف الثلج" title="الثلج">❄</button>
   <button class="fsb" id="fsBtn" aria-label="ملء الشاشة" title="ملء الشاشة للعرض على الشاشة الكبيرة">⛶</button>
   <button class="idxb" id="idxOpen" aria-haspopup="dialog">الفهرس</button>
@@ -549,6 +606,11 @@ li::marker{color:var(--gold)}
       <figcaption><b>مخطوط برمنغهام القرآني.</b> تحفظه مكتبة كادبري للأبحاث في جامعة برمنغهام (Mingana Islamic Arabic 1572a). أُرّخ رقّه بالكربون المشع بين عامَي 568 و645م باحتمال 95.4%، وهو مكتوب بالخط الحجازي ويضم أجزاء من سور الكهف ومريم وطه. <a href="https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is" target="_blank" rel="noopener">صفحة الجامعة</a> · الصورة من ويكيميديا كومنز، ملكية عامة.</figcaption>
     </figure>
   </div>
+  <div class="think">
+    <div class="tcol ev"><span>ما تثبته الشواهد</span><p>رقّ مخطوط برمنغهام أُرّخ بالكربون المشع بين 568 و645م، والخط حجازي.</p></div>
+    <div class="tcol tr"><span>ما تنقله الروايات</span><p>كتابة القرآن الكريم في عهد النبي ﷺ على يد كتّاب الوحي، ثم جمعه في مصحف.</p></div>
+    <div class="tq"><b>سؤال للتفكير</b><p>لماذا لا يكفي تأريخ الرقّ وحده لتحديد وقت الكتابة عليه؟</p><details><summary>إضاءة للنقاش</summary><p>تأريخ الكربون يقيس عمر الجلد الذي صُنع منه الرقّ، أما الكتابة فقد تأتي بعد ذلك بمدة.</p></details></div>
+  </div>
 </section>
 
 <!-- المحطة الثانية -->
@@ -589,6 +651,11 @@ li::marker{color:var(--gold)}
       <div class="row" style="justify-content:center"><button class="btn pri" id="sceneNext">بدء المشهد</button></div>
       <p class="note">هذا مشهد تمثيلي صُمّم لتقريب الفكرة، وليس رواية تاريخية.</p>
     </div>
+  </div>
+  <div class="think">
+    <div class="tcol ev"><span>ما تثبته الشواهد</span><p>كثير من الكتابات العربية المبكرة جاءت حروفها المتشابهة بلا نقط في أغلب المواضع.</p></div>
+    <div class="tcol tr"><span>ما يعتمد عليه القارئ</span><p>السياق، والحفظ، ومعرفة الموضوع المكتوب عنه.</p></div>
+    <div class="tq"><b>سؤال للتفكير</b><p>متى يكفي السياق لقراءة الكلمة الصحيحة، ومتى لا يكفي؟</p><details><summary>إضاءة للنقاش</summary><p>يكفي حين تدل بقية الجملة على المعنى، ولا يكفي حين تصلح أكثر من قراءة في الموضع نفسه، كما في «اقبلوا» و«اقتلوا».</p></details></div>
   </div>
 </section>
 
@@ -639,6 +706,11 @@ li::marker{color:var(--gold)}
     </div>
   </div>
   <div class="order"><b>عن ترتيب المحطتين الثالثة والرابعة:</b> رتّبناهما بحسب وظيفة العلامات؛ فالثالثة عن نقطٍ تميّز الحروف، والرابعة عن نقطٍ تضبط النطق. ولا يعني هذا الترتيب أن أحد النظامين سبق الآخر؛ فمسألة الأسبقية ما تزال موضع بحث.</div>
+  <div class="think">
+    <div class="tcol ev"><span>ما تثبته الشواهد</span><p>البردية PERF 558 المؤرّخة سنة 22هـ فيها نقط على بعض الحروف دون غيرها.</p></div>
+    <div class="tcol tr"><span>ما تنقله الروايات</span><p>نصر بن عاصم ويحيى بن يعمر نظّما نقط الحروف في العصر الأموي.</p></div>
+    <div class="tq"><b>سؤال للتفكير</b><p>كيف نوفّق بين نقطٍ في بردية سنة 22هـ وروايةٍ تنسب تنظيم النقط إلى العصر الأموي؟</p><details><summary>إضاءة للنقاش</summary><p>الفرق بين وجود النقط واستعمالها متفرقةً، وبين تنظيمها وتعميمها نظامًا ثابتًا.</p></details></div>
+  </div>
 </section>
 
 <!-- المحطة الرابعة -->
@@ -683,6 +755,11 @@ li::marker{color:var(--gold)}
     </div>
     <div class="spec"><span class="stk big dk nov" id="ilmW"><span class="L v">عَلَم</span><span class="L d">علم</span><span class="L r">علم</span></span></div>
   </div>
+  <div class="think">
+    <div class="tcol ev"><span>ما تثبته الشواهد</span><p>وصلتنا مصاحف مبكرة تُضبط فيها الحركات بنقطٍ ملوّنة تخالف لون الحروف.</p></div>
+    <div class="tcol tr"><span>ما تنقله الروايات</span><p>أبو الأسود الدؤلي أول من وضع هذه الطريقة لضبط النطق.</p></div>
+    <div class="tq"><b>سؤال للتفكير</b><p>لماذا كُتبت نقط الحركات بلونٍ يخالف لون الحروف؟</p><details><summary>إضاءة للنقاش</summary><p>حتى لا تختلط بنقط الإعجام التي تميّز الحروف؛ فالنقطة فوق الدال مثلًا قد تُقرأ ذالًا.</p></details></div>
+  </div>
 </section>
 
 <!-- المحطة الخامسة -->
@@ -706,6 +783,11 @@ li::marker{color:var(--gold)}
   </div>
   <h3 style="margin-top:24px;font-size:26px">علامات أخرى نعرفها اليوم</h3>
   <div class="ex" id="ex"></div>
+  <div class="think">
+    <div class="tcol ev"><span>ما تثبته الشواهد</span><p>الحركات التي نكتبها اليوم أشكال مختلفة عن النقط، وتظهر في المخطوطات اللاحقة.</p></div>
+    <div class="tcol tr"><span>ما تنقله الروايات</span><p>الخليل بن أحمد أخذ الفتحة من الألف، والضمة من الواو، والكسرة من الياء.</p></div>
+    <div class="tq"><b>سؤال للتفكير</b><p>ما المشكلة التي حلّها جعلُ الحركة شكلًا مختلفًا عن النقطة؟</p><details><summary>إضاءة للنقاش</summary><p>صار الكاتب يستعمل لونًا واحدًا، ولم تعد نقطة الحركة تلتبس بنقطة الإعجام.</p></details></div>
+  </div>
 </section>
 
 
@@ -808,6 +890,18 @@ li::marker{color:var(--gold)}
 </section>
 </main>
 
+
+<button class="gfab" id="gOpen" aria-label="المرشد الذكي"><span class="gav">ح</span><span class="gtx">اسأل المرشد</span></button>
+<div class="gpn" id="gPn" role="dialog" aria-label="المرشد الذكي" hidden>
+  <div class="ghd"><span class="gav">ح</span><div><b>مرشد الحرف</b><small>يجيب عن أسئلة الرحلة</small></div><button class="gx" id="gX" aria-label="إغلاق">×</button></div>
+  <div class="gms" id="gMs" aria-live="polite"></div>
+  <div class="gch" id="gCh"></div>
+  <form class="gfm" id="gFm"><input id="gIn" placeholder="اكتبوا سؤالًا عن الحروف والنقط…" aria-label="سؤال للمرشد" autocomplete="off"><button class="btn pri" type="submit">إرسال</button></form>
+</div>
+<div class="bdg" id="bdg" role="dialog" aria-label="الإنجازات" hidden>
+  <div class="bpn"><div class="ghd"><span class="gav">★</span><div><b>إنجازات الرحلة</b><small id="bSum"></small></div><button class="gx" id="bX" aria-label="إغلاق">×</button></div><div class="bgrid" id="bGrid"></div></div>
+</div>
+<div class="toast" id="toast" aria-live="polite"></div>
 <nav class="nav" aria-label="التنقل بين المحطات">
   <button class="btn" id="prev">السابق</button>
   <div class="pos" id="pos"></div>
@@ -1270,6 +1364,90 @@ $('#toRiver').onclick = () => $('#river').scrollIntoView({ behavior: 'smooth', b
   $('#snowBtn').onclick = () => set(!on);
   addEventListener('resize', size); size(); set(on && !RM);
 }
+
+/* الإنجازات */
+const BADGES = {
+  morph: ['قارئ الرسم', 'تتبّع تحوّل الكلمة إلى الحركات'], ctx: ['محقق السياق', 'كشف كيف يحسم السياق القراءة'], scene: ['شاهد المشهد', 'أكمل مشهد «حرف واحد ومصير»'],
+  dots: ['صانع النقط', 'بدّل النقط على الحروف المتشابهة'], lab: ['مختبر الأسماء', 'حوّل كلمة إلى رسمٍ بلا نقط'], abu: ['نقط أبي الأسود', 'جرّب مواضع النقط الثلاثة'],
+  kh: ['علامات الخليل', 'قارن النقط الملوّنة بعلامات الحركات'], root: ['عائلة الجذر', 'استكشف ثلاثة جذور'], alam: ['رفيق الأعلام', 'قلب أربع بطاقات من الأعلام'],
+  think: ['المفكّر الناقد', 'فتح ثلاثة أسئلة للتفكير'], quiz: ['المتقن', 'أحرز 7 من 8 أو أكثر في الاختبار'], guide: ['محاور المرشد', 'سأل المرشد الذكي']
+};
+let GOT = {}; try { GOT = JSON.parse(localStorage.getItem('harf-badges') || '{}'); } catch (e) {}
+const CNT = {};
+const tick1 = (k, need) => { CNT[k] = (CNT[k] || 0) + 1; if (CNT[k] >= need) award(k); };
+function award(k) { if (GOT[k] || !BADGES[k]) return; GOT[k] = 1; try { localStorage.setItem('harf-badges', JSON.stringify(GOT)); } catch (e) {} drawXP(); toast(`شارة جديدة: ${BADGES[k][0]}`); }
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('on'), 2600); }
+function drawXP() { const n = Object.keys(GOT).length, N = Object.keys(BADGES).length; $('#xpN').textContent = `${n}/${N}`; $('#bSum').textContent = `${n} من ${N} شارة`; $('#bGrid').innerHTML = Object.entries(BADGES).map(([k, b]) => `<div class="bd ${GOT[k] ? 'on' : ''}"><i>${GOT[k] ? '★' : '☆'}</i><b>${b[0]}</b><small>${b[1]}</small></div>`).join(''); }
+$('#xpBtn').onclick = () => { $('#bdg').hidden = false; $('#bX').focus(); };
+$('#bX').onclick = () => { $('#bdg').hidden = true; };
+$('#bdg').onclick = e => { if (e.target.id === 'bdg') $('#bdg').hidden = true; };
+drawXP();
+document.addEventListener('click', e => {
+  const t = e.target;
+  if (t.closest('[data-ms="2"]')) award('morph');
+  if (t.closest('#revCtx')) award('ctx');
+  if (t.closest('[data-btt]') || t.closest('[data-f]')) tick1('dots', 3);
+  if (t.closest('[data-abu]')) { CNT.abuS = CNT.abuS || new Set(); CNT.abuS.add(t.closest('[data-abu]').dataset.abu); if (CNT.abuS.size === 3) award('abu'); }
+  if (t.closest('#khK')) award('kh');
+  if (t.closest('#roots [data-k]')) { CNT.rS = CNT.rS || new Set(); CNT.rS.add(t.closest('[data-k]').dataset.k); if (CNT.rS.size >= 3) award('root'); }
+  if (t.closest('.alm')) tick1('alam', 4);
+  if (t.closest('.think summary')) tick1('think', 3);
+}, true);
+$('#labIn').addEventListener('change', () => award('lab'));
+{ const sn = $('#sceneNext'); new MutationObserver(() => { if (sn.textContent.includes('إعادة')) award('scene'); }).observe(sn, { childList: true, characterData: true, subtree: true }); }
+{ const z = $('#qz'); new MutationObserver(() => { const sc = z.querySelector('.score'); if (sc) { const v = parseInt(sc.textContent); if (v >= 7) award('quiz'); } }).observe(z, { childList: true, subtree: true }); }
+
+/* القراءة الصوتية */
+if ('speechSynthesis' in window) {
+  $$('.st .sh').forEach(h => { const b = document.createElement('button'); b.className = 'say'; b.type = 'button'; b.innerHTML = '<span aria-hidden="true">🔊</span> استماع'; h.appendChild(b);
+    b.onclick = () => { if (speechSynthesis.speaking) { speechSynthesis.cancel(); b.classList.remove('on'); return; }
+      const sec = h.closest('.st'); const txt = [h.querySelector('h2').textContent, ...[...sec.querySelectorAll('.cols > div:first-child > p, .lead')].slice(0, 5).map(p => p.textContent)].join('. ');
+      const u = new SpeechSynthesisUtterance(txt); u.lang = 'ar-SA'; u.rate = .95; const v = speechSynthesis.getVoices().find(v => /^ar/i.test(v.lang)); if (v) u.voice = v;
+      u.onend = () => b.classList.remove('on'); b.classList.add('on'); speechSynthesis.speak(u); }; });
+  window.addEventListener('hashchange', () => speechSynthesis.cancel());
+}
+
+/* المرشد الذكي */
+const KB = [
+  [['نقط الإعجام', 'الإعجام', 'تميز الحروف', 'نقط الحروف'], 'نقط الإعجام نقطٌ توضع فوق الحرف أو تحته لتمييز الحروف المتشابهة في الرسم، مثل الباء والتاء والثاء. تفاصيلها في المحطة الثالثة.', 's3'],
+  [['الحركات', 'حركة', 'التشكيل', 'الضبط', 'فتحة', 'ضمة', 'كسرة'], 'الحركات تضبط نطق الحرف دون أن تغيّر الحرف نفسه. بدأت نقطًا ملوّنة عند أبي الأسود، ثم صارت أشكالًا عند الخليل.', 's4'],
+  [['الفرق', 'الفرق بين'], 'القاعدة السريعة: إذا غيّرت العلامة الحرفَ نفسه فهي نقط إعجام، وإذا غيّرت نطقه فهي حركة.', 'quiz'],
+  [['أبو الأسود', 'الدؤلي'], 'أبو الأسود الدؤلي من علماء البصرة، توفي نحو 69هـ، وتنسب إليه الروايات نقط الحركات: فوق الحرف للفتحة، وتحته للكسرة، وأمامه للضمة.', 's4'],
+  [['الخليل', 'الفراهيدي', 'العين', 'العروض'], 'الخليل بن أحمد الفراهيدي عالم بصري من القرن الثاني الهجري، صاحب «العين» وعلم العروض، وتنسب إليه الروايات علامات الحركات القريبة مما نكتبه اليوم.', 's5'],
+  [['نصر', 'يحيى', 'يعمر', 'عاصم'], 'نصر بن عاصم الليثي ويحيى بن يعمر العدواني من علماء البصرة، وتربط الروايات اسميهما بتنظيم نقط الحروف في العصر الأموي.', 's3'],
+  [['برمنغهام', 'مخطوط', 'المصحف', 'الرق'], 'مخطوط برمنغهام تحفظه مكتبة كادبري بجامعة برمنغهام، وأُرّخ رقّه بالكربون المشع بين 568 و645م. يمكن تكبيره في المحطة الأولى.', 's1'],
+  [['النمارة', 'نقش', 'امرئ القيس'], 'نقش النمارة سنة 328م نقش بلغةٍ عربية مكتوب بالخط النبطي المتأخر، ومحفوظ في متحف اللوفر.', 'welcome'],
+  [['بردية', 'perf', '558', 'البردي'], 'البردية PERF 558 مؤرّخة سنة 22هـ (643م)، وفيها نقط على بعض الحروف دون غيرها، وهي محفوظة في المكتبة الوطنية النمساوية.', 's3'],
+  [['السياق', 'بلا نقط', 'حلل'], 'حين تغيب النقط يعتمد القارئ على السياق: «حلل» قد تكون حُلَل أو جَلَل أو خَلَل، وكلمة «للصيف» دلّت على الثياب.', 's2'],
+  [['اقبلوا', 'اقتلوا', 'المشهد', 'القاضي'], 'في مشهد «حرف واحد ومصير» نقطة واحدة تحت الحرف تجعله «اقبلوا»، ونقطتان فوقه تجعلانه «اقتلوا». المشهد تمثيلي لتقريب الفكرة.', 's2'],
+  [['الجذر', 'الاشتقاق', 'كتب'], 'تُبنى أكثر الكلمات العربية من جذرٍ ثلاثي؛ من «ك ت ب» تخرج كَتَبَ وكاتِب وكِتاب ومَكتبة ومَكتب. جرّبوا شجرة الجذر في المحطة السادسة.', 'arabic'],
+  [['المثنى', 'تتميز', 'تتفوق', 'مقارنة', 'الإنجليزية'], 'من خصائص العربية: المثنى، وخمسة ضمائر للمخاطب، والإعراب، والاشتقاق من الجذر. المقارنة كاملة في المحطة السادسة.', 'arabic'],
+  [['18 ديسمبر', 'اليوم العالمي', 'الأمم المتحدة', 'ديسمبر'], 'يُحتفل باليوم العالمي للغة العربية في 18 ديسمبر، وهو تاريخ قرار الجمعية العامة 3190 سنة 1973 الذي جعل العربية لغة رسمية في الأمم المتحدة.', 'welcome'],
+  [['سيبويه', 'الكتاب'], 'سيبويه (ت نحو 180هـ) صاحب «الكتاب»، أقدم كتاب جامع في النحو العربي وصل إلينا.', 'alam'],
+  [['ابن منظور', 'لسان العرب', 'معجم'], 'ابن منظور (ت 711هـ) صاحب «لسان العرب»، من أوسع معاجم العربية.', 'alam'],
+  [['السكون', 'الشدة', 'التنوين'], 'السكون والشدة والتنوين من علامات الضبط؛ أمثلتها في نهاية المحطة الخامسة.', 's5'],
+  [['حافظ', 'قصيدة', 'قالوا'], 'في «قالوا وقلنا» بيتان من قصيدة حافظ إبراهيم «اللغة العربية تنعى حظها» (1903)، وآية من سورة يوسف، وقول للثعالبي.', 'said']
+];
+const SUG = ['ما الفرق بين نقط الإعجام والحركات؟', 'من أبو الأسود الدؤلي؟', 'لماذا 18 ديسمبر؟', 'ما مخطوط برمنغهام؟', 'بماذا تتميّز العربية؟'];
+const norm = t => t.replace(/[ً-ْٰـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase();
+function answer(q) {
+  const n = norm(q); let best = null, sc = 0;
+  for (const e of KB) { const s = e[0].reduce((a, k) => a + (n.includes(norm(k)) ? norm(k).length : 0), 0); if (s > sc) { sc = s; best = e; } }
+  return best || [[], 'لم أجد إجابة دقيقة لهذا السؤال في محتوى الركن. جرّبوا سؤالًا عن النقط أو الحركات أو أحد الأعلام، أو اختاروا من الاقتراحات.', null];
+}
+function gSay(who, text, go) {
+  const m = document.createElement('div'); m.className = 'gm ' + who; $('#gMs').appendChild(m);
+  if (who === 'me') { m.textContent = text; } else {
+    let i = 0; const tw = setInterval(() => { m.textContent = text.slice(0, i += 3); $('#gMs').scrollTop = 1e6; if (i >= text.length) { clearInterval(tw); if (go) { const a = document.createElement('a'); a.href = '#' + go; a.className = 'ggo'; a.textContent = 'انتقل إلى المحطة ←'; a.onclick = () => { $('#gPn').hidden = true; }; m.appendChild(a); } } }, 18);
+  }
+  $('#gMs').scrollTop = 1e6;
+}
+const ask = q => { gSay('me', q); award('guide'); const a = answer(q); setTimeout(() => gSay('bot', a[1], a[2]), 380); };
+$('#gCh').innerHTML = SUG.map(t => `<button type="button">${t}</button>`).join('');
+$('#gCh').onclick = e => { const b = e.target.closest('button'); if (b) ask(b.textContent); };
+$('#gFm').onsubmit = e => { e.preventDefault(); const v = $('#gIn').value.trim(); if (v) { ask(v); $('#gIn').value = ''; } };
+$('#gOpen').onclick = () => { const p = $('#gPn'); p.hidden = !p.hidden; if (!p.hidden) { if (!$('#gMs').children.length) gSay('bot', 'أهلًا بكم. أنا مرشد الحرف، أجيب عن أسئلة الرحلة: النقط، والحركات، والأعلام، والمخطوطات، واليوم العالمي للغة العربية.'); $('#gIn').focus(); } };
+$('#gX').onclick = () => { $('#gPn').hidden = true; };
 
 fromHash();
 }
