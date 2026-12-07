@@ -22,7 +22,7 @@
    LAYOUT: مشهد كامل للواجهة ثم فصول؛ لكل محطة رأس لازوردي برقم ذهبي، والمحتوى في بطاقات بيضاء */
 :root{color-scheme:light;
 --lap:#0A1A4A;--lap2:#13297A;--lap3:#1E3A9E;--gold:#E2B95B;--gold2:#F6DFA0;
---bg:#FBF8F1;--card:#FFFFFF;--ink:#14193A;--mute:#5D6283;--line:#ECE6D6;
+--bg:#F3F7FC;--card:#FFFFFF;--ink:#14193A;--mute:#5A6487;--line:#E1E8F2;--ice:#DCE9F8;
 --ijam:#2456E6;--hrk:#D93A3A;--hl:#D98A00;--c:var(--gold);
 --sh:0 1px 2px rgba(20,25,58,.05),0 14px 34px rgba(20,25,58,.08);--r:26px;
 --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23E2B95B' stroke-width='1'%3E%3Cpath d='M48 8l11.3 28.7L88 48 59.3 59.3 48 88 36.7 59.3 8 48l28.7-11.3z'/%3E%3Cpath d='M19.7 19.7L48 31.4l28.3-11.7L64.6 48l11.7 28.3L48 64.6 19.7 76.3 31.4 48z'/%3E%3Ccircle cx='48' cy='48' r='9'/%3E%3C/g%3E%3C/svg%3E")}
@@ -343,13 +343,37 @@ li::marker{color:var(--gold)}
 .lb button{background:var(--gold);color:var(--lap);border:0;border-radius:14px;min-width:48px;min-height:48px;font-size:22px;font-weight:700}
 .lb .cap{position:absolute;bottom:14px;inset-inline:14px;color:#fff;font-size:15px;text-align:center;z-index:2;text-shadow:0 1px 3px #000}
 
+/* ===== أجواء الشتاء ===== */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+.fsb[aria-pressed=true]{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
+.drift{position:absolute;inset-inline:0;bottom:-1px;width:100%;height:clamp(60px,9vw,120px);z-index:0;pointer-events:none}
+.stage::after{display:none}
+.stage{background:radial-gradient(70% 60% at 78% 12%,rgba(220,233,248,.22),transparent 60%),radial-gradient(80% 90% at 50% 38%,#1C3796 0%,#0F2466 45%,#081440 100%)}
+.sh{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1200V14C1150 26 1110 10 1060 20S960 34 900 18 800 6 740 22 640 32 580 16 470 6 410 22 300 30 240 14 130 8 70 24 20 18 0 12Z' fill='%23fff'/%3E%3C/svg%3E"),radial-gradient(120% 140% at 85% 0%,var(--lap3),var(--lap2) 45%,var(--lap) 100%);background-repeat:no-repeat;background-size:100% 26px,auto;background-position:top,center;padding-top:clamp(34px,5vw,58px)}
+.sh h2{text-shadow:0 2px 14px rgba(0,0,0,.25)}
+.card,.route a,.rn,.fam button,.ex>div,.sw>div,.guess>div,.src li{border-color:var(--line)}
+.spec::before{border-color:#D5E2F2}
+.seg{background:#E6EEF8}
+.note{background:#EEF5FD;border-color:#D4E3F5}
+.bar{background:#E1E8F2}
+.ln.nar .who{background:#E8EFF8}
+.ln.nar .say{border-color:#CFDDEE}
+.scene .bd{background:linear-gradient(180deg,#F2F7FD,#fff 30%)}
+.lab{background:linear-gradient(135deg,#fff,#EEF5FD)}
+.labin input{border-color:#CFDDEE}
+.btn{border-color:#CFDBEA}
+.vcard,.order{border-color:#D5E2F2}
+.morph::after{content:"";position:absolute;inset-inline:0;top:0;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 30' preserveAspectRatio='none'%3E%3Cpath d='M0 0H600V10C560 22 520 6 480 16S400 26 350 12 270 4 220 18 130 24 90 10 30 6 0 14Z' fill='%23E6EEF8'/%3E%3C/svg%3E") top/100% 100% no-repeat}
+
 </style>
 </head>
 <body>
 
+<canvas id="snow" aria-hidden="true"></canvas>
 <header class="top">
   <div class="brand"><span class="mk" aria-hidden="true">ب</span><span>على ضفاف الحرف<small>العربية عبر الزمن</small></span></div>
   <nav class="bank" id="bank" aria-label="المحطات"></nav>
+  <button class="fsb" id="snowBtn" aria-pressed="true" aria-label="إيقاف الثلج" title="الثلج">❄</button>
   <button class="fsb" id="fsBtn" aria-label="ملء الشاشة" title="ملء الشاشة للعرض على الشاشة الكبيرة">⛶</button>
   <button class="idxb" id="idxOpen" aria-haspopup="dialog">الفهرس</button>
 </header>
@@ -383,6 +407,7 @@ li::marker{color:var(--gold)}
       <details class="dwhy"><summary>لماذا 18 ديسمبر؟</summary><p>في 18 ديسمبر 1973 أصدرت الجمعية العامة للأمم المتحدة القرار 3190 الذي أدرج العربية ضمن اللغات الرسمية ولغات العمل في الأمم المتحدة، ويُحتفل بهذا اليوم كل عام منذ 2012. ويتحدث العربية يوميًا أكثر من 400 مليون نسمة. وموضوع عام 2026 بحسب اليونسكو: «اللغة العربية والتنوع الثقافي: احتفاءً بالحوار والتفاهم المتبادل» (ترجمة).</p></details>
     </div>
     <div class="hint" aria-hidden="true">حرّكوا المؤشر فوق النقاط</div>
+    <svg class="drift" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C120 40 220 90 340 66 S560 30 700 58 S940 96 1080 62 S1320 40 1440 64 V120 H0Z" fill="#fff" opacity=".18"/><path d="M0 92 C160 70 260 104 420 86 S700 62 860 84 S1180 108 1440 86 V120 H0Z" fill="var(--bg)"/></svg>
   </div>
 
   <div class="feat">
@@ -976,13 +1001,13 @@ $('#fsBtn').onclick = () => { try { document.fullscreenElement ? document.exitFu
     const step = Math.max(3, Math.round(fs / 38)), d = o.getImageData(0, 0, W, H).data, T = [];
     for (let y = 0; y < H; y += step) for (let x = 0; x < W; x += step) if (d[(y * W + x) * 4 + 3] > 140) T.push([x + (Math.random() - .5) * step * .4, y + (Math.random() - .5) * step * .4]);
     const old = P; P = T.map((t, i) => { const q = old[i]; return { x: q ? q.x : Math.random() * W, y: q ? q.y : Math.random() * H, vx: 0, vy: 0, tx: t[0], ty: t[1], s: step * (.36 + Math.random() * .22), c: Math.random() < .05 ? '#FF8A80' : COLS[i % COLS.length] }; });
-    S = Array.from({ length: Math.round(W * H / 9000) }, () => ({ x: Math.random() * W, y: Math.random() * H, s: Math.random() * 1.6 + .3, a: Math.random() * .5 + .1, v: Math.random() * .15 + .03 }));
+    S = Array.from({ length: Math.round(W * H / 6000) }, () => ({ x: Math.random() * W, y: Math.random() * H, s: Math.random() * 2.2 + .6, a: Math.random() * .5 + .35, v: Math.random() * .6 + .25, w: Math.random() * 6.283 }));
     ttl.classList.add('pc'); built = true;
     if (RM) { P.forEach(p => { p.x = p.tx; p.y = p.ty; }); draw(); }
   }
   function draw() {
     cx.clearRect(0, 0, W, H);
-    for (const s of S) { cx.globalAlpha = s.a; cx.fillStyle = '#F6DFA0'; cx.beginPath(); cx.arc(s.x, s.y, s.s, 0, 6.283); cx.fill(); }
+    for (const s of S) { cx.globalAlpha = s.a; cx.fillStyle = '#FFFFFF'; cx.beginPath(); cx.arc(s.x, s.y, s.s, 0, 6.283); cx.fill(); }
     cx.globalAlpha = 1;
     for (const p of P) { cx.fillStyle = p.c; cx.beginPath(); cx.arc(p.x, p.y, p.s, 0, 6.283); cx.fill(); }
   }
@@ -994,7 +1019,7 @@ $('#fsBtn').onclick = () => { try { document.fullscreenElement ? document.exitFu
       if (d2 < 9000) { const f = (9000 - d2) / 9000 * 6; const d = Math.sqrt(d2) || 1; ax += dx / d * f; ay += dy / d * f; }
       p.vx = (p.vx + ax) * .82; p.vy = (p.vy + ay) * .82; p.x += p.vx; p.y += p.vy;
     }
-    for (const s of S) { s.y -= s.v; if (s.y < -4) { s.y = H + 4; s.x = Math.random() * W; } }
+    for (const s of S) { s.w += .01; s.y += s.v * (s.s * .5); s.x += Math.sin(s.w) * .35; if (s.y > H + 4) { s.y = -4; s.x = Math.random() * W; } }
     draw(); requestAnimationFrame(tick);
   }
   const start = () => { if (!built) build(); if (RM || run || !built) return; run = true; requestAnimationFrame(tick); };
@@ -1007,6 +1032,18 @@ $('#fsBtn').onclick = () => { try { document.fullscreenElement ? document.exitFu
   document.fonts.load('700 100px Amiri').then(() => { if ($('#welcome').classList.contains('on')) { build(); start(); } });
 }
 $('#toRiver').onclick = () => $('#river').scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+/* ثلج خفيف على الصفحة */
+{
+  const c = $('#snow'), x = c.getContext('2d'); let F = [], on = true, w = 0, h = 0, raf = 0;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try { if (localStorage.getItem('harf-snow') === '0') on = false; } catch (e) {}
+  const size = () => { const d = Math.min(2, devicePixelRatio || 1); w = innerWidth; h = innerHeight; c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0); F = Array.from({ length: Math.round(w * h / 22000) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 2.4 + .8, v: Math.random() * .7 + .3, k: Math.random() * 6.283, a: Math.random() * .45 + .25 })); };
+  const loop = () => { x.clearRect(0, 0, w, h); for (const f of F) { f.k += .012; f.y += f.v; f.x += Math.sin(f.k) * .4; if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; } x.globalAlpha = f.a; x.fillStyle = '#A9C3E8'; x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.283); x.fill(); } raf = requestAnimationFrame(loop); };
+  const set = v => { on = v; $('#snowBtn').setAttribute('aria-pressed', v); $('#snowBtn').setAttribute('aria-label', v ? 'إيقاف الثلج' : 'تشغيل الثلج'); c.style.display = v ? '' : 'none'; cancelAnimationFrame(raf); if (v && !RM) loop(); try { localStorage.setItem('harf-snow', v ? '1' : '0'); } catch (e) {} };
+  $('#snowBtn').onclick = () => set(!on);
+  addEventListener('resize', size); size(); set(on && !RM);
+}
 
 fromHash();
 }
