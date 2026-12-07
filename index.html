@@ -239,6 +239,71 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
 .lb button{background:#fff;color:#1B2440;border:0;border-radius:14px;min-width:48px;min-height:48px;font-size:22px;font-weight:800}
 .lb .cap{position:absolute;bottom:14px;inset-inline:14px;color:#fff;font-size:15px;text-align:center;z-index:2;text-shadow:0 1px 3px #000}
 
+/* ===== الإضافات ===== */
+.fsb{background:var(--card);border:1px solid var(--line);border-radius:999px;width:44px;height:44px;font-size:20px;color:var(--ink)}
+/* شريط اليوم العالمي */
+.day{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(14px,2.4vw,28px);align-items:center;background:linear-gradient(100deg,#0E6E6A,#12A39A 45%,#2E8BD8);color:#fff;border-radius:28px;padding:clamp(14px,2vw,22px) clamp(16px,2.6vw,30px);margin-bottom:18px;box-shadow:0 16px 36px rgba(18,163,154,.28);position:relative;overflow:hidden}
+.day::before{content:"ض ع ح ب ك ل م ن";position:absolute;inset-inline-start:-10px;top:50%;transform:translateY(-50%);font-family:Amiri,serif;font-size:120px;letter-spacing:.3em;white-space:nowrap;opacity:.08;pointer-events:none}
+.dbadge{position:relative;z-index:1;width:clamp(78px,9vw,112px);height:clamp(78px,9vw,112px);border-radius:24px;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.dlogo{width:100%;height:100%;object-fit:contain;padding:8px}
+.dfall{display:none;flex-direction:column;align-items:center;color:#0E6E6A;line-height:1}
+.dfall b{font-family:Amiri,serif;font-size:clamp(44px,5vw,60px);line-height:1.1}
+.dfall small{font-weight:800;font-size:12px}
+.dbadge.nologo .dfall{display:flex}
+.dtxt{position:relative;z-index:1}
+.dk{font-weight:800;font-size:clamp(20px,2.4vw,28px);line-height:1.3}
+.dt{font-size:clamp(15px,1.4vw,17px);opacity:.92;margin-top:2px}
+.dwhy{margin-top:6px;font-size:15px}
+.dwhy summary{cursor:pointer;font-weight:700;display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:2px 14px;list-style:none}
+.dwhy summary::-webkit-details-marker{display:none}
+.dwhy p{margin:8px 0 0;max-width:70ch;opacity:.95}
+.dcount{position:relative;z-index:1;background:#fff;color:#0E6E6A;border-radius:22px;padding:10px 18px;text-align:center;min-width:110px;display:flex;flex-direction:column;line-height:1.2}
+.dcount b{font-size:clamp(34px,4vw,48px);font-weight:800;color:#F08A24}
+.dcount span{font-weight:700;font-size:14px}
+@media(max-width:700px){.day{grid-template-columns:auto minmax(0,1fr)}.dcount{grid-column:1/-1;flex-direction:row;justify-content:center;gap:10px;align-items:baseline}}
+/* حروف الخلفية في الواجهة ونزول النقط */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي";position:absolute;inset:0;font-family:Amiri,serif;font-size:64px;line-height:1.6;color:var(--ink);opacity:.045;word-spacing:.5em;padding:10px;pointer-events:none;overflow:hidden}
+.hero>*{position:relative}
+.morph .stk .d,.morph .stk .v{transition:opacity .6s,transform .7s cubic-bezier(.3,1.6,.5,1)}
+.morph.s0 .stk .d{transform:translateY(-.35em)}
+.morph.s0 .stk .v,.morph.s1 .stk .v{transform:translateY(-.25em)}
+/* نهر الزمن */
+.river{margin:clamp(22px,3.4vw,38px) 0}
+.rhd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:10px}
+.rhd h3{font-size:clamp(24px,2.8vw,32px)}
+.rhd p{margin:0;color:var(--mute);font-size:15px}
+.rtrack{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 14px;position:relative;scrollbar-width:thin}
+.rtrack::before{content:"";position:absolute;inset-inline:0;top:16px;height:8px;border-radius:8px;background:linear-gradient(90deg,#7B61FF,#E5484D,#3B74F2,#12A39A);opacity:.85;min-width:calc(var(--n,8) * 224px)}
+.rn{scroll-snap-align:start;position:relative;display:flex;flex-direction:column;gap:3px;text-decoration:none;background:var(--card);border-radius:20px;padding:16px;box-shadow:var(--sh);border-top:5px solid var(--c);transition:transform .2s}
+.rn:hover{transform:translateY(-4px)}
+.rd{position:absolute;top:-26px;inset-inline-start:18px;width:20px;height:20px;border-radius:50%;background:var(--card);border:5px solid var(--c)}
+.rn b{color:var(--c);font-size:15px}
+.rn strong{font-weight:800;line-height:1.4}
+.rn small{color:var(--mute);font-size:14px;line-height:1.6}
+/* مختبر النقط */
+.lab{margin-top:26px;--c:#3B74F2}
+.labh h3{font-size:clamp(22px,2.6vw,30px)}
+.labh p{color:var(--mute);margin:4px 0 0}
+.labin{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.labin input{flex:1 1 260px;min-height:52px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px Almarai,sans-serif;padding:8px 16px}
+.labin input:focus{outline:none;border-color:var(--c)}
+.labout{display:flex;justify-content:center;align-items:center;min-height:200px;margin-top:14px;border-radius:22px;background:var(--bg);overflow-x:auto;padding:0 14px}
+.labout .stk{font-size:clamp(54px,8vw,110px)}
+.labstat{text-align:center;font-weight:700;color:var(--c);margin-top:10px}
+/* الشهادة */
+.certf{margin-top:16px;--c:#1F9D63}
+.certf h3{font-size:24px}
+.cert{margin-top:16px}
+.cin{background:var(--card);border-radius:28px;padding:clamp(24px,4vw,48px);text-align:center;box-shadow:var(--sh);border:10px double color-mix(in srgb,#12A39A 40%,var(--line));position:relative}
+.cmk .stk{font-size:90px;line-height:1.3}
+.ck{font-weight:700;color:var(--mute)}
+.cin h2{font-size:clamp(34px,5vw,56px);color:#12A39A;margin:4px 0 10px}
+.cto{margin:0;color:var(--mute)}
+.cnm{font-size:clamp(30px,4.6vw,50px);font-weight:800;margin:6px auto 12px;border-bottom:3px solid #F08A24;display:inline-block;padding:0 24px 4px}
+.cft{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px;color:var(--mute);font-weight:700;font-size:15px}
+@media print{body.printing *{visibility:hidden}body.printing .cin,body.printing .cin *{visibility:visible}body.printing .cin{position:fixed;inset:24px;box-shadow:none}body.printing .top,body.printing .nav{display:none}}
+
 </style>
 </head>
 <body>
@@ -246,6 +311,7 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
 <header class="top">
   <div class="brand"><span class="mk" aria-hidden="true">ب</span><span>على ضفاف الحرف<small>العربية عبر الزمن</small></span></div>
   <nav class="bank" id="bank" aria-label="المحطات"></nav>
+  <button class="fsb" id="fsBtn" aria-label="ملء الشاشة" title="ملء الشاشة للعرض على الشاشة الكبيرة">⛶</button>
   <button class="idxb" id="idxOpen" aria-haspopup="dialog">الفهرس</button>
 </header>
 
@@ -262,6 +328,20 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
 
 <!-- الافتتاحية -->
 <section class="st" style="--c:#12A39A" id="welcome" aria-labelledby="h-welcome">
+  <div class="day" id="day">
+    <div class="dbadge">
+      <img class="dlogo" src="wald-logo.png" alt="شعار اليوم العالمي للغة العربية" onerror="this.closest('.dbadge').classList.add('nologo');this.remove()">
+      <span class="dfall" aria-hidden="true"><b>ض</b><small>18 ديسمبر</small></span>
+    </div>
+    <div class="dtxt">
+      <div class="dk">اليوم العالمي للغة العربية · 18 ديسمبر</div>
+      <div class="dt">موضوع عام 2026: اللغة العربية والتنوع الثقافي، احتفاءً بالحوار والتفاهم المتبادل</div>
+      <details class="dwhy"><summary>لماذا 18 ديسمبر؟</summary>
+        <p>في 18 ديسمبر 1973 أصدرت الجمعية العامة للأمم المتحدة القرار 3190 الذي أدرج العربية ضمن اللغات الرسمية ولغات العمل في الأمم المتحدة، ويُحتفل بهذا اليوم كل عام منذ 2012. ويتحدث العربية يوميًا أكثر من 400 مليون نسمة.</p>
+      </details>
+    </div>
+    <div class="dcount" id="dcount" aria-live="polite"></div>
+  </div>
   <div class="hero">
     <div>
       <div class="hello">أهلًا بكم في ركننا</div>
@@ -286,6 +366,10 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
     <a href="#s5" style="--c:#7B61FF"><b>5</b><span>الخليل بن أحمد</span><small>شكل الحركات اليوم</small></a>
     <a href="#quiz" style="--c:#1F9D63"><b>؟</b><span>اختبار قصير</span><small>نقط أم حركة؟</small></a>
   </div>
+  <section class="river" aria-labelledby="h-river">
+    <div class="rhd"><h3 id="h-river">نهر الزمن</h3><p>من النقش إلى الحركة: محطات الكتابة العربية على خط واحد. بالضغط على أي محطة تُفتح صفحتها.</p></div>
+    <div class="rtrack" id="rtrack" tabindex="0" aria-label="خط زمني قابل للتمرير"></div>
+  </section>
   <div class="cols intro">
     <div>
       <span class="tag">قبل الإسلام</span>
@@ -394,6 +478,12 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
   <h3 style="margin-top:26px;font-size:26px">حروف أخرى تتشارك الرسم</h3>
   <p style="margin:6px 0 0;color:var(--mute);font-size:16px">يتبدّل الحرف بالضغط على البطاقة.</p>
   <div class="fam" id="fam"></div>
+  <div class="lab card">
+    <div class="labh"><span class="tag">مختبر النقط</span><h3>كيف كانت ستُكتب أسماؤنا بلا نقط؟</h3><p>اكتبوا اسمًا أو كلمة بالعربية، ثم بدّلوا بين الكتابتين.</p></div>
+    <div class="labin"><input id="labIn" type="text" dir="rtl" maxlength="28" value="على ضفاف الحرف" aria-label="اكتبوا اسمًا أو كلمة"><div class="row" style="margin-top:0"><button class="btn" id="labR" aria-pressed="true">بلا نقط</button><button class="btn" id="labD" aria-pressed="false">بالنقط</button></div></div>
+    <div class="labout"><span class="stk nov nod" id="labW"><span class="L v"></span><span class="L d"></span><span class="L r"></span></span></div>
+    <div class="labstat" id="labStat"></div>
+  </div>
 
   <div class="cols" style="margin-top:28px">
     <figure class="fig">
@@ -490,10 +580,11 @@ ul{padding-inline-start:1.2em;margin:8px 0 0}
     <li><b>نقش النمارة</b>، 328م، متحف اللوفر، باريس، رقم AO 4083. <a href="https://collections.louvre.fr/en/ark:/53355/cl010123278" target="_blank" rel="noopener">collections.louvre.fr/en/ark:/53355/cl010123278</a>. الصورة: Marie-Lan Nguyen، ويكيميديا كومنز، ملكية عامة.</li>
     <li><b>مخطوط برمنغهام القرآني</b>، مكتبة كادبري للأبحاث، جامعة برمنغهام، Mingana Islamic Arabic 1572a؛ رقٌّ مؤرّخ بالكربون المشع بين 568 و645م. <a href="https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is" target="_blank" rel="noopener">birmingham.ac.uk</a>. الصورة: ويكيميديا كومنز، ملكية عامة.</li>
     <li><b>البردية PERF 558</b>، جمادى الأولى 22هـ / 643م، مجموعة الأرشيدوق راينر، المكتبة الوطنية النمساوية، فيينا. الصورة: <a href="https://commons.wikimedia.org/wiki/File:PERF_558,_recto.jpg" target="_blank" rel="noopener">ويكيميديا كومنز</a>، ملكية عامة.</li>
+    <li><b>اليوم العالمي للغة العربية</b>، الأمم المتحدة: <a href="https://www.un.org/ar/observances/arabiclanguageday/" target="_blank" rel="noopener">un.org/ar/observances/arabiclanguageday</a>؛ وموضوع عام 2026 من صفحة فعالية اليونسكو: <a href="https://indico.un.org/event/1024479/" target="_blank" rel="noopener">indico.un.org/event/1024479</a>.</li>
     <li><b>نص الآية الثالثة من سورة التوبة</b>: <a href="https://quran.com/9/3" target="_blank" rel="noopener">quran.com/9/3</a>.</li>
   </ol>
   <h3><span class="kind k2">رسوم تعليمية</span>مصمّمة لهذا الموقع</h3>
-  <p>الأمثلة الآتية رسومٌ تعليمية صُمّمت لتقريب الفكرة، وليست صورًا من مخطوطات: تحوّل كلمة «الكتابة» في الافتتاحية، ورسم «حلل» واحتمالاته، ومشهد «حرفٌ واحد.. ومصير»، وتحوّل الرسم إلى الباء والتاء والثاء وبطاقات الحروف المتشابهة، ومحاكاة نقط أبي الأسود، والمقارنة بين النقط الملوّنة وعلامات الخليل، وأمثلة السكون والشدّة والتنوين، وأسئلة الاختبار. استُعمل فيها الأزرق لنقط الإعجام والأحمر للحركات تمييزًا لهما، ولا يعني ذلك أن المخطوطات القديمة استعملت هذين اللونين تحديدًا.</p>
+  <p>الأمثلة الآتية رسومٌ تعليمية صُمّمت لتقريب الفكرة، وليست صورًا من مخطوطات: تحوّل كلمة «الكتابة» في الافتتاحية، ورسم «حلل» واحتمالاته، ومشهد «حرفٌ واحد.. ومصير»، وتحوّل الرسم إلى الباء والتاء والثاء وبطاقات الحروف المتشابهة، ومختبر النقط الذي يحوّل الكلمات إلى رسمٍ بلا نقط، ونهر الزمن، ومحاكاة نقط أبي الأسود، والمقارنة بين النقط الملوّنة وعلامات الخليل، وأمثلة السكون والشدّة والتنوين، وأسئلة الاختبار. استُعمل فيها الأزرق لنقط الإعجام والأحمر للحركات تمييزًا لهما، ولا يعني ذلك أن المخطوطات القديمة استعملت هذين اللونين تحديدًا.</p>
   <h3>مراجع</h3>
   <ol>
     <li>الداني، أبو عمرو عثمان بن سعيد (ت 444هـ). <i>المحكم في نقط المصاحف</i>. تحقيق عزة حسن. دمشق: وزارة الثقافة والإرشاد القومي، 1960؛ ط2: دار الفكر، 1407هـ. <a href="https://shamela.ws/book/10920" target="_blank" rel="noopener">shamela.ws/book/10920</a></li>
@@ -710,8 +801,19 @@ const specQ = q => q.abu ? `<span class="abu"><span class="g">م</span><i class=
 function drawQ() {
   const z = $('#qz');
   if (qi >= Q.length) {
-    z.innerHTML = `<div class="card" style="text-align:center"><div class="score">${sco} من ${Q.length}</div><p>${sco === Q.length ? 'إجابات صحيحة في كل الأسئلة؛ تمييزٌ دقيق بين نقط الحروف وعلامات الحركات.' : sco >= Q.length - 2 ? 'نتيجة جيدة. والقاعدة التي تحسم الأسئلة كلها: نقط الإعجام تغيّر الحرف، والحركة تغيّر النطق.' : 'القاعدة: إذا غيّرت العلامة الحرفَ نفسه فهي نقط إعجام، وإذا غيّرت نطقه فهي حركة. يمكن إعادة المحاولة.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="qAgain">إعادة الاختبار</button><button class="btn" id="qSrc">المصادر</button></div></div>`;
-    $('#qAgain').onclick = () => { qi = 0; sco = 0; drawQ(); }; $('#qSrc').onclick = () => show(7, 1); return;
+    z.innerHTML = `<div class="card" style="text-align:center"><div class="score">${sco} من ${Q.length}</div><p>${sco === Q.length ? 'إجابات صحيحة في كل الأسئلة؛ تمييزٌ دقيق بين نقط الحروف وعلامات الحركات.' : sco >= Q.length - 2 ? 'نتيجة جيدة. والقاعدة التي تحسم الأسئلة كلها: نقط الإعجام تغيّر الحرف، والحركة تغيّر النطق.' : 'القاعدة: إذا غيّرت العلامة الحرفَ نفسه فهي نقط إعجام، وإذا غيّرت نطقه فهي حركة. يمكن إعادة المحاولة.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="qAgain">إعادة الاختبار</button><button class="btn" id="qSrc">المصادر</button></div></div>
+    <div class="card certf"><h3>شهادة الرحلة</h3><p>اكتبوا الاسم لإصدار شهادة إتمام الرحلة وطباعتها.</p><div class="labin"><input id="cName" type="text" maxlength="40" placeholder="الاسم" aria-label="الاسم"><button class="btn pri" id="cMake">إصدار الشهادة</button></div></div>
+    <div class="cert" id="cert" hidden></div>`;
+    $('#qAgain').onclick = () => { qi = 0; sco = 0; drawQ(); }; $('#qSrc').onclick = () => show(7, 1);
+    $('#cMake').onclick = () => {
+      const n = $('#cName').value.trim(); if (!n) { $('#cName').focus(); return; }
+      const c = $('#cert'); const d = new Date().toLocaleDateString('ar-SA-u-ca-islamic-umalqura-nu-arab', { day: 'numeric', month: 'long', year: 'numeric' });
+      c.innerHTML = `<div class="cin"><div class="cmk"><span class="stk"><span class="L v">ض</span><span class="L d">ض</span><span class="L r">ص</span></span></div><div class="ck">شهادة إتمام رحلة</div><h2>على ضفاف الحرف</h2><p class="cto">تُمنح هذه الشهادة إلى</p><div class="cnm"></div><p>لإتمام الرحلة في تاريخ الكتابة العربية من النقش إلى الحركة، واجتياز الاختبار بنتيجة <b>${sco} من ${Q.length}</b>.</p><div class="cft"><span>${d}</span><span>اليوم العالمي للغة العربية</span></div></div><div class="row" style="justify-content:center"><button class="btn pri" id="cPrint">طباعة الشهادة</button></div>`;
+      c.querySelector('.cnm').textContent = n; c.hidden = false;
+      $('#cPrint').onclick = () => { document.body.classList.add('printing'); try { window.print(); } catch (e) {} setTimeout(() => document.body.classList.remove('printing'), 500); };
+      c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    return;
   }
   const q = Q[qi]; answered = false;
   z.innerHTML = `<div class="qn">السؤال ${qi + 1} من ${Q.length}</div><div class="bar"><i style="width:${qi / Q.length * 100}%"></i></div>
@@ -759,6 +861,63 @@ li.addEventListener('pointermove', e => {
 const up = e => { pts.delete(e.pointerId); lastD = 0; const v = [...pts.values()][0]; if (v) last = v; };
 li.addEventListener('pointerup', up); li.addEventListener('pointercancel', up);
 addEventListener('resize', () => { if (lb.classList.contains('open')) doFit(); });
+
+/* اليوم العالمي للغة العربية: العدّ التنازلي */
+{
+  const now = new Date(), y = now.getFullYear();
+  const today = new Date(y, now.getMonth(), now.getDate());
+  let target = new Date(y, 11, 18); if (today > target) target = new Date(y + 1, 11, 18);
+  const n = Math.round((target - today) / 864e5);
+  const unit = n <= 10 ? 'أيام' : 'يومًا';
+  $('#dcount').innerHTML = n === 0 ? '<b>اليوم</b><span>نحتفل بالعربية</span>' : n === 1 ? '<span>يبقى</span><b>يوم</b><span>واحد</span>' : n === 2 ? '<span>يبقى</span><b>يومان</b>' : `<span>يبقى</span><b>${n}</b><span>${unit}</span>`;
+}
+
+/* نهر الزمن */
+const TL = [
+  ['328م', 'نقش النمارة', 'نقش بلغةٍ عربية مكتوب بالخط النبطي المتأخر.', 'welcome', '#12A39A'],
+  ['568–645م', 'رقّ مخطوط برمنغهام', 'تأريخ الرقّ بالكربون المشع، والخط حجازي.', 's1', '#12A39A'],
+  ['22هـ / 643م', 'البردية PERF 558', 'نقطٌ على بعض الحروف، ومواضع أخرى بلا نقط.', 's3', '#3B74F2'],
+  ['ت نحو 69هـ', 'أبو الأسود الدؤلي', 'تنسب إليه الروايات نقط الحركات بلونٍ مخالف.', 's4', '#E5484D'],
+  ['العصر الأموي', 'نصر بن عاصم ويحيى بن يعمر', 'تربط الروايات اسميهما بتنظيم نقط الحروف.', 's3', '#3B74F2'],
+  ['القرن 2هـ', 'الخليل بن أحمد', 'علامات حركات قريبة مما نكتبه اليوم.', 's5', '#7B61FF'],
+  ['1973م', 'العربية في الأمم المتحدة', 'القرار 3190 في 18 ديسمبر يجعلها لغة رسمية ولغة عمل.', 'welcome', '#F08A24'],
+  ['2012م', 'اليوم العالمي للغة العربية', 'يُحتفل به في 18 ديسمبر من كل عام.', 'welcome', '#F08A24']
+];
+$('#rtrack').innerHTML = TL.map(t => `<a href="#${t[3]}" class="rn" style="--c:${t[4]}"><span class="rd"></span><b>${t[0]}</b><strong>${t[1]}</strong><small>${t[2]}</small></a>`).join('');
+$('#rtrack').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.getAttribute('href') === '#welcome') { e.preventDefault(); $('#day').scrollIntoView({ behavior: 'smooth' }); } });
+
+/* مختبر النقط */
+const DOT = { 'ب': 1, 'ت': 2, 'ث': 3, 'ن': 1, 'ي': 2, 'ج': 1, 'خ': 1, 'ذ': 1, 'ز': 1, 'ش': 3, 'ض': 1, 'ظ': 1, 'غ': 1, 'ف': 1, 'ق': 2, 'ة': 2 };
+const MAP = { 'ب': 'ٮ', 'ت': 'ٮ', 'ث': 'ٮ', 'ج': 'ح', 'خ': 'ح', 'ذ': 'د', 'ز': 'ر', 'ش': 'س', 'ض': 'ص', 'ظ': 'ط', 'غ': 'ع', 'ف': 'ڡ', 'ق': 'ٯ', 'ة': 'ه' };
+const isAr = c => /[ء-يٱ-ۓ]/.test(c || '');
+const NONJOIN = 'اأإآٱدذرزوؤةء';
+function toRasm(t) {
+  const a = [...t]; let out = '';
+  for (let i = 0; i < a.length; i++) {
+    const c = a[i]; let j = i + 1; while (j < a.length && /[ً-ْٰ]/.test(a[j])) j++;
+    const joinsNext = isAr(a[j]) && !NONJOIN.includes(c);
+    if (c === 'ن') out += joinsNext ? 'ٮ' : 'ں';
+    else if (c === 'ي') out += joinsNext ? 'ٮ' : 'ى';
+    else out += MAP[c] || c;
+  }
+  return out;
+}
+const strip = t => t.replace(/[ً-ْٰ]/g, '');
+let labMode = 'r';
+function drawLab() {
+  const raw = ($('#labIn').value || '').replace(/[<>&"']/g, '').slice(0, 28) || 'على ضفاف الحرف';
+  const w = $('#labW'); w.querySelector('.v').textContent = raw; w.querySelector('.d').textContent = strip(raw); w.querySelector('.r').textContent = toRasm(strip(raw));
+  w.className = labMode === 'r' ? 'stk nov nod' : 'stk';
+  const dots = [...strip(raw)].reduce((s, c) => s + (DOT[c] || 0), 0);
+  $('#labStat').textContent = dots ? `في هذه الكتابة ${dots === 1 ? 'نقطة واحدة' : dots === 2 ? 'نقطتان' : dots <= 10 ? dots + ' نقاط' : dots + ' نقطة'} إعجام. ${labMode === 'r' ? 'من دونها يعتمد القارئ على السياق وحده.' : 'وكل نقطة منها تحدّد حرفًا بعينه.'}` : 'لا توجد في هذه الكلمة نقط إعجام.';
+}
+$('#labIn').addEventListener('input', drawLab);
+$('#labR').onclick = () => { labMode = 'r'; $('#labR').setAttribute('aria-pressed', 'true'); $('#labD').setAttribute('aria-pressed', 'false'); drawLab(); };
+$('#labD').onclick = () => { labMode = 'd'; $('#labD').setAttribute('aria-pressed', 'true'); $('#labR').setAttribute('aria-pressed', 'false'); drawLab(); };
+drawLab();
+
+/* ملء الشاشة */
+$('#fsBtn').onclick = () => { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); } catch (e) {} };
 
 fromHash();
 }
