@@ -564,6 +564,97 @@ body{background:radial-gradient(60% 40% at 100% 0%,rgba(255,111,160,.07),transpa
 .nav .pos{color:var(--mute)}
 body[data-pg=welcome] .gfab{display:none}
 .stage .btn.ghost{background:rgba(36,71,201,.45);border-color:rgba(255,255,255,.75);color:#fff}
+/* مِداد بأسلوب أنضج */
+.stage{background:
+  radial-gradient(45% 40% at 12% 18%,rgba(120,220,255,.45),transparent 70%),
+  radial-gradient(40% 45% at 88% 22%,rgba(150,120,255,.5),transparent 70%),
+  linear-gradient(180deg,#2F5FE8 0%,#4A86FF 40%,#8EC5FF 74%,#DCEEFF 100%)}
+.stage::after{background:conic-gradient(from 200deg at 50% 0%,transparent,rgba(255,255,255,.2),transparent 20%,rgba(160,220,255,.25),transparent 40%)}
+.sh{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1200V14C1150 26 1110 10 1060 20S960 34 900 18 800 6 740 22 640 32 580 16 470 6 410 22 300 30 240 14 130 8 70 24 20 18 0 12Z' fill='%23fff'/%3E%3C/svg%3E"),radial-gradient(70% 120% at 0% 100%,rgba(120,220,255,.35),transparent 60%),linear-gradient(120deg,#5B9DFF 0%,#3366EE 45%,#6A4CF0 100%)}
+.tq{background:radial-gradient(90% 120% at 0% 100%,rgba(120,220,255,.35),transparent 60%),linear-gradient(130deg,#4F7BFF,#6A4CF0)}
+.mdg{width:clamp(220px,21vw,320px);animation:none;filter:drop-shadow(0 20px 30px rgba(20,35,130,.28))}
+.mdb{max-width:250px;border-radius:16px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border:1px solid #fff;font-size:14.5px;padding:10px 16px}
+.mdb small{display:block;font-weight:700;font-size:12px;color:var(--lav);margin-bottom:2px}
+.mdb::after{border-top-color:rgba(255,255,255,.9)}
+.md-pan{animation:flt 5s ease-in-out infinite}
+.md-l{opacity:0;animation:cyc 6s infinite}
+.md-l.l2{animation-delay:2s}.md-l.l3{animation-delay:4s}
+@keyframes cyc{0%,4%{opacity:0}8%,30%{opacity:1}36%,100%{opacity:0}}
+.md-sty{transform-box:view-box;transform-origin:266px 228px;animation:sty 3s ease-in-out infinite}
+@keyframes sty{50%{transform:rotate(-8deg)}}
+.md-dot{animation:flt 3.6s ease-in-out infinite}.md-dot.d2{animation-delay:1s}.md-dot.d3{animation-delay:2s}
+.gav{background:linear-gradient(160deg,#DCE8FF,#B9CCFF)}
+.gav svg{transform:none}
+@media(max-width:1180px){.mdg{width:170px}}
+
+/* ===== خريطة الرحلة ===== */
+.jhd p{color:var(--mute);max-width:640px;margin-top:6px}
+.jmap{position:relative;margin:8px 0 6px;background:
+  radial-gradient(60% 80% at 100% 0%,rgba(91,157,255,.14),transparent 70%),
+  radial-gradient(50% 70% at 0% 100%,rgba(124,92,255,.12),transparent 70%),#fff;
+  border:1px solid var(--line);border-radius:34px;box-shadow:var(--sh);overflow:hidden}
+.jmap::before{content:"";position:absolute;inset:0;background-image:var(--pat);background-size:120px;opacity:.06}
+.jpath{position:absolute;inset:0;overflow:visible}
+.jpath path{fill:none;stroke-linecap:round}
+.jb{stroke:#DCE5F7;stroke-width:14}
+.jp{stroke:url(#none);stroke:#4F7BFF;stroke-width:14;transition:stroke-dashoffset 1.4s cubic-bezier(.6,0,.2,1);filter:drop-shadow(0 4px 10px rgba(79,123,255,.4))}
+.jn{position:absolute;transform:translate(-50%,-30px);width:150px;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;padding:0;text-align:center;animation:jin .6s var(--d) both}
+@keyframes jin{from{opacity:0;transform:translate(-50%,-10px) scale(.8)}}
+.jn i{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:Amiri,serif;font-weight:700;font-size:28px;line-height:1;color:#fff;background:var(--c);border:4px solid #fff;box-shadow:0 10px 22px rgba(30,50,140,.22);transition:transform .25s}
+.jn i svg{width:24px;height:24px}
+.jn b{font-weight:700;font-size:15px;line-height:1.45;color:var(--ink);margin-top:6px}
+.jn small{font-size:12.5px;color:var(--mute)}
+.jn:hover i{transform:scale(1.1)}
+.jn.done i::after{content:"✓";position:absolute;margin:-38px -38px 0 0;width:22px;height:22px;border-radius:50%;background:#FFD24D;color:#2A2050;font:700 13px/22px 'IBM Plex Sans Arabic';box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.jn.done i{position:relative}
+.jn.lock i{background:#EEF2FA;color:#9AA6C4;box-shadow:none;border-color:#E1E7F3}
+.jn.lock b,.jn.lock small{opacity:.55}
+.jn.cur i{box-shadow:0 0 0 0 var(--c);animation:pls 1.8s infinite}
+@keyframes pls{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 55%,transparent)}100%{box-shadow:0 0 0 18px transparent}}
+.jn.nudge{animation:ndg .5s}
+@keyframes ndg{25%{transform:translate(-50%,-38px)}60%{transform:translate(-50%,-26px)}}
+.jme{position:absolute;transform:translate(14px,-92px);display:flex;align-items:center;gap:6px;pointer-events:none;animation:flt 2.4s ease-in-out infinite;z-index:2}
+.jme svg{width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,#DCE8FF,#B9CCFF);border:3px solid #fff;box-shadow:0 8px 18px rgba(30,50,140,.25)}
+.jme em{font-style:normal;font-weight:700;font-size:12.5px;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px}
+.jft{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-weight:700;color:var(--lap);margin-bottom:10px}
+.jrs{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:14px}
+@media(max-width:640px){.jn{width:132px}.jn b{font-size:14px}.jn i{width:54px;height:54px;font-size:25px}.jme{transform:translate(10px,-86px)}}
+/* الانتقال عبر الزمن */
+.warp{position:fixed;inset:0;z-index:80;display:grid;place-items:center;pointer-events:none;opacity:0;visibility:hidden;background:radial-gradient(circle at 50% 50%,#6FB3FF 0%,#3366EE 40%,#2A1F8F 100%);overflow:hidden}
+.warp.on{visibility:visible;animation:wIn .3s both}
+.warp.off{animation:wOut .45s both}
+@keyframes wIn{from{opacity:0}to{opacity:1}}
+@keyframes wOut{from{opacity:1}to{opacity:0;transform:scale(1.08)}}
+.wv{position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.0) 0deg 5deg,rgba(255,255,255,.35) 5.4deg 5.8deg,rgba(255,255,255,0) 6.2deg 11deg);-webkit-mask:radial-gradient(circle,transparent 8%,#000 40%,transparent 75%);mask:radial-gradient(circle,transparent 8%,#000 40%,transparent 75%)}
+.warp.on .wv{animation:wSp 1.3s cubic-bezier(.3,0,.2,1) both}
+.wv.w2{opacity:.5;transform:rotate(3deg)}
+.warp.on .wv.w2{animation:wSp2 1.3s cubic-bezier(.3,0,.2,1) both}
+@keyframes wSp{from{transform:scale(.4) rotate(0)}to{transform:scale(1.6) rotate(25deg)}}
+@keyframes wSp2{from{transform:scale(.3) rotate(10deg)}to{transform:scale(1.9) rotate(-20deg)}}
+.wt{position:relative;text-align:center;color:#fff}
+.wt small{display:block;font-weight:700;font-size:16px;color:#BFE6FF;letter-spacing:0;opacity:0}
+.wt b{display:block;font-family:Amiri,serif;font-size:clamp(46px,8vw,104px);line-height:1.2;text-shadow:0 10px 40px rgba(10,20,90,.5);opacity:0}
+.wt span{display:block;font-weight:500;font-size:clamp(18px,2.2vw,26px);opacity:0}
+.warp.on .wt small{animation:wTx .5s .1s both}.warp.on .wt b{animation:wBig .7s .15s both}.warp.on .wt span{animation:wTx .5s .35s both}
+@keyframes wTx{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes wBig{from{opacity:0;transform:scale(1.6);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+/* الوجهة التالية */
+.nxt{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(28px,4vw,44px);padding:18px 22px;border-radius:26px;background:linear-gradient(110deg,#fff 0%,#F2F6FF 100%);border:1px dashed #B9C9F0;position:relative;overflow:hidden}
+.nxt::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:6px;background:var(--grad)}
+.nxi small{display:block;font-weight:700;color:var(--lav);font-size:13px}
+.nxi b{display:block;font-family:Amiri,serif;font-size:1.5em;color:var(--lap);line-height:1.3}
+.nxi span{color:var(--mute);font-size:14px}
+/* أختام الجواز */
+.stamps{padding:16px 16px 0}
+.stamps h4{margin:0 0 10px;font-family:Amiri,serif;font-size:1.3em;color:var(--lap)}
+.stamps>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:10px}
+.stp{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;opacity:.4;filter:grayscale(1)}
+.stp i{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:Amiri,serif;font-size:24px;font-weight:700;color:var(--c);border:3px dashed var(--c);transform:rotate(-12deg)}
+.stp small{font-size:12px;line-height:1.4;color:var(--ink)}
+.stp.on{opacity:1;filter:none}
+.stp.on i{background:color-mix(in srgb,var(--c) 12%,#fff)}
+.jn b{background:rgba(255,255,255,.92);border-radius:10px;padding:1px 8px;box-shadow:0 2px 8px rgba(30,50,140,.06)}
+.jn small{background:rgba(255,255,255,.85);border-radius:8px;padding:0 6px}
 
 </style>
 </head>
@@ -608,35 +699,38 @@ body[data-pg=welcome] .gfab{display:none}
       <div class="row ctas"><button class="btn gold" data-go="s1">ابدأ الرحلة</button><button class="btn ghost" id="toRiver">نهر الزمن</button></div>
       <details class="dwhy"><summary>لماذا 18 ديسمبر؟</summary><p>في 18 ديسمبر 1973 أصدرت الجمعية العامة للأمم المتحدة القرار 3190 الذي أدرج العربية ضمن اللغات الرسمية ولغات العمل في الأمم المتحدة، ويُحتفل بهذا اليوم كل عام منذ 2012. ويتحدث العربية يوميًا أكثر من 400 مليون نسمة. وموضوع عام 2026 بحسب اليونسكو: «اللغة العربية والتنوع الثقافي: احتفاءً بالحوار والتفاهم المتبادل» (ترجمة).</p></details>
     </div>
-<button class="mdx" id="mdHero" type="button" aria-label="مِداد، رفيقة الرحلة: اضغطوا لطرح سؤال">
-      <span class="mdb">أنا <b>مِداد</b>، رفيقتكم في رحلة الحرف. عندكم سؤال؟ اضغطوا عليّ.</span>
-      <svg class="mdg" viewBox="40 20 270 400" aria-hidden="true">
-       <ellipse cx="150" cy="406" rx="92" ry="11" fill="rgba(25,45,140,.22)"/>
-       <ellipse cx="126" cy="401" rx="20" ry="9" fill="#2A2F5A"/><ellipse cx="174" cy="401" rx="20" ry="9" fill="#2A2F5A"/>
-       <path d="M70 398c4-80 18-148 40-176q40-17 80 0c22 28 36 96 40 176z" fill="#FF7FA8"/>
-       <path d="M70 398c1-10 2-18 3-26h154c1 8 2 16 3 26z" fill="#EE5F8E"/>
-       <path d="M150 232v164" stroke="#EE5F8E" stroke-width="3"/>
-       <circle cx="162" cy="272" r="5" fill="#fff"/><circle cx="162" cy="306" r="5" fill="#fff"/><circle cx="162" cy="340" r="5" fill="#fff"/>
-       <path d="M112 228c-20 22-28 62-24 92h18c0-30 6-58 18-76z" fill="#EE5F8E"/><circle cx="97" cy="326" r="12" fill="#F7CDAA"/>
-       <g class="md-pen"><g transform="translate(236 178) rotate(22)"><rect x="-6" y="-112" width="12" height="132" rx="5" fill="#E9B949"/><rect x="-6" y="-34" width="12" height="8" fill="#C9922E"/><path d="M-6-112L0-136L6-112z" fill="#3A2A1A"/></g>
-        <g class="md-spark" transform="translate(287 50)"><path d="M0-14L3.5-3.5L14 0L3.5 3.5L0 14L-3.5 3.5L-14 0L-3.5-3.5z" fill="#FFE27A"/><circle r="4" fill="#fff"/></g></g>
-       <path d="M188 228c27 8 48-14 56-42l-18-8c-6 22-20 36-40 34z" fill="#EE5F8E"/><circle cx="236" cy="180" r="13" fill="#F7CDAA"/>
+<button class="mdx" id="mdHero" type="button" aria-label="مِداد، مساعدة الركن: اضغطوا لطرح سؤال">
+      <span class="mdb"><small>مِداد · مساعدة الركن الذكية</small>اسألوني عن أي محطة أو علَم أو مخطوط.</span>
+      <svg class="mdg" viewBox="80 40 300 420" aria-hidden="true">
+       <defs><linearGradient id="mdAb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25327A"/><stop offset="1" stop-color="#151C4E"/></linearGradient>
+       <linearGradient id="mdGl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#9FE7FF" stop-opacity=".18"/></linearGradient></defs>
+       <ellipse cx="168" cy="444" rx="86" ry="9" fill="rgba(20,30,110,.22)"/>
+       <path d="M138 182c-22 22-32 96-38 258h134c-4-150-12-224-30-258q-34-14-66 0z" fill="url(#mdAb)"/>
+       <path d="M171 196c2 80 4 160 2 244" stroke="#7FD8FF" stroke-width="2.5" opacity=".7"/>
+       <path d="M148 196c-12 34-12 70-2 92l18-6c-8-22-8-52 0-80z" fill="#1B2462"/>
+       <g transform="rotate(-14 150 292)"><rect x="128" y="268" width="44" height="58" rx="6" fill="#0E1640"/><rect x="132" y="272" width="36" height="50" rx="4" fill="#3D7BFF" opacity=".85"/><path d="M138 290h22M138 298h16M138 306h20" stroke="#fff" stroke-width="2" opacity=".8"/></g>
+       <path d="M196 192c22 10 42 24 62 28l2 15c-24-2-46-12-68-24z" fill="#1B2462"/>
+       <ellipse cx="265" cy="228" rx="9" ry="7" fill="#EFC3A0"/>
+       <path class="md-sty" d="M266 228l26-24" stroke="#EAF2FF" stroke-width="4" stroke-linecap="round"/>
        <g id="mdHead">
- <path d="M150 60C96 60 76 106 78 150c2 50 24 78 72 84 48-6 70-34 72-84 2-44-18-90-72-90z" fill="#2F55D4"/>
- <path d="M150 60c-30 0-52 14-63 36 20-16 40-22 63-22s43 6 63 22c-11-22-33-36-63-36z" fill="#4A74F0"/>
- <ellipse cx="150" cy="150" rx="53" ry="57" fill="#4A74F0"/>
- <ellipse cx="150" cy="152" rx="46" ry="50" fill="#F7CDAA"/>
- <path d="M104 140c4-34 22-50 46-50s42 16 46 50c-10-18-26-28-46-28s-36 10-46 28z" fill="#2F55D4"/>
- <path d="M122 134q10-6 20-1M158 133q10-5 20 1" stroke="#5A3A2E" stroke-width="3.2" fill="none" stroke-linecap="round"/>
- <g class="md-eyes"><ellipse cx="132" cy="152" rx="6.8" ry="9" fill="#1B2350"/><ellipse cx="168" cy="152" rx="6.8" ry="9" fill="#1B2350"/><circle cx="134.5" cy="148" r="2.4" fill="#fff"/><circle cx="170.5" cy="148" r="2.4" fill="#fff"/></g>
- <ellipse cx="119" cy="170" rx="9" ry="5.5" fill="#FF8FA3" opacity=".6"/><ellipse cx="181" cy="170" rx="9" ry="5.5" fill="#FF8FA3" opacity=".6"/>
- <path d="M149 160q-3 7 3 8" stroke="#D99876" stroke-width="2.4" fill="none" stroke-linecap="round"/>
- <path d="M138 177q12 14 24 0q-12 5-24 0z" fill="#C94A63"/>
+ <path d="M172 76c-28 0-40 22-38 48 2 26-8 46-4 72 22 10 58 10 80-2-4-24-6-44-4-68 3-30-8-50-34-50z" fill="#3B5BDB"/>
+ <path d="M172 76c-20 0-31 10-35 24 12-10 24-13 37-13 14 0 26 4 34 12-5-14-16-23-36-23z" fill="#5C7CFA"/>
+ <path d="M186 100c12 4 18 14 18 26 0 16-8 30-20 32-10 1-16-8-16-22 0-18 6-34 18-36z" fill="#EFC3A0"/>
+ <path d="M168 112c4-10 10-14 18-12-8 4-12 14-12 26 0 10 2 18 8 26-10-4-16-14-16-26 0-6 1-10 2-14z" fill="#3B5BDB"/>
 </g>
-       <path d="M96 210q54 30 108 0l4 24q-58 32-116 0z" fill="#FFC94D"/>
-       <path d="M166 236l24-2 6 70-24 2z" fill="#FFC94D"/>
-       <path d="M168 258l24-2M169 280l24-2" stroke="#FF6B8A" stroke-width="5"/>
-       <path d="M172 306v8M178 305v9M184 305v8M190 304v8" stroke="#FFC94D" stroke-width="2.5" stroke-linecap="round"/>
+       <g class="md-pan">
+        <rect x="282" y="96" width="92" height="118" rx="16" fill="url(#mdGl)" stroke="rgba(255,255,255,.85)" stroke-width="1.5"/>
+        <path d="M296 112h30" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/><circle cx="356" cy="112" r="4" fill="#7FD8FF"/>
+        <g font-family="Amiri,serif" font-weight="700" text-anchor="middle" fill="#fff">
+         <text class="md-l l1" x="328" y="176" font-size="62">ٮ</text>
+         <text class="md-l l2" x="328" y="176" font-size="62">ب</text>
+         <text class="md-l l3" x="328" y="176" font-size="62">بَ</text>
+        </g>
+        <g font-family="IBM Plex Sans Arabic,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">
+         <text class="md-l l1" x="328" y="204">رسم</text><text class="md-l l2" x="328" y="204">إعجام</text><text class="md-l l3" x="328" y="204">حركة</text>
+        </g>
+       </g>
+       <circle class="md-dot" cx="300" cy="248" r="4" fill="#7FD8FF"/><circle class="md-dot d2" cx="366" cy="236" r="3" fill="#FFD97A"/><circle class="md-dot d3" cx="276" cy="86" r="3" fill="#fff"/>
       </svg>
     </button>
     <div class="hint" aria-hidden="true">حرّكوا المؤشر فوق النقاط</div>
@@ -652,18 +746,9 @@ body[data-pg=welcome] .gfab{display:none}
       <div class="seg"><button data-ms="0">الرسم</button><button data-ms="1">النقط</button><button data-ms="2">الحركات</button></div>
     </div>
   </div>
-  <div class="sect"><span class="eyebrow">المحطات</span><h2>محطات الرحلة وركن العربية</h2></div>
-  <div class="route" aria-label="محطات الركن">
-    <a href="#s1" style="--c:#12A39A"><b>1</b><span>القرآن الكريم والتدوين</span><small>الحفظ والكتابة معًا</small></a>
-    <a href="#s2" style="--c:#F08A24"><b>2</b><span>كيف نقرأ الحروف بلا نقط؟</span><small>السياق ومشهد تمثيلي</small></a>
-    <a href="#s3" style="--c:#3B74F2"><b>3</b><span>نقط الإعجام</span><small>لكل حرف شكله</small></a>
-    <a href="#s4" style="--c:#E5484D"><b>4</b><span>أبو الأسود الدؤلي</span><small>نقط الحركات الملوّنة</small></a>
-    <a href="#s5" style="--c:#7B61FF"><b>5</b><span>الخليل بن أحمد</span><small>شكل الحركات اليوم</small></a>
-    <a href="#arabic" style="--c:#2E8BD8"><b>6</b><span>بماذا تتميّز العربية؟</span><small>مقارنة بالإنجليزية والفرنسية</small></a>
-    <a href="#alam" style="--c:#C99A2E"><b>7</b><span>أعلام العربية</span><small>علماء وأدباء خدموها</small></a>
-    <a href="#said" style="--c:#D93A3A"><b>8</b><span>قالوا وقلنا</span><small>أقوال وجدار للجمل</small></a>
-    <a href="#quiz" style="--c:#1F9D63"><b>؟</b><span>اختبار قصير</span><small>نقط أم حركة؟</small></a>
-  </div>
+  <div class="sect jhd"><span class="eyebrow">رحلتكم عبر الزمن</span><h2>خريطة الرحلة</h2><p>تُفتح كل محطة بعد الوصول إلى ما قبلها، ويُختم جواز الرحلة عند كل وصول. مِداد تقف حيث توقفتم.</p></div>
+  <div class="jmap" id="jmap" role="group" aria-label="خريطة الرحلة"><svg class="jpath" id="jsvg" aria-hidden="true"><path class="jb"/><path class="jp"/></svg></div>
+  <div class="jft"><span id="jstat"></span><button class="jrs" id="jReset" type="button">بدء الرحلة من جديد</button></div>
   <section class="river" id="river" aria-labelledby="h-river">
     <div class="rhd"><span class="eyebrow">الخط الزمني</span><h3 id="h-river">نهر الزمن</h3><p>من النقش إلى الحركة: محطات الكتابة العربية على خط واحد. بالضغط على أي محطة تُفتح صفحتها.</p></div>
     <div class="rtrack" id="rtrack" tabindex="0" aria-label="خط زمني قابل للتمرير"></div>
@@ -989,17 +1074,18 @@ body[data-pg=welcome] .gfab{display:none}
 </main>
 
 
-<button class="gfab" id="gOpen" aria-label="اسألوا مِداد"><span class="gav"><svg viewBox="76 56 148 184" aria-hidden="true"><use href="#mdHead"/></svg></span><span class="gtx">اسألوا مِداد</span></button>
-<div class="gpn" id="gPn" role="dialog" aria-label="مِداد، رفيقة الرحلة" hidden>
-  <div class="ghd"><span class="gav"><svg viewBox="76 56 148 184" aria-hidden="true"><use href="#mdHead"/></svg></span><div><b>مِداد</b><small>رفيقة الرحلة، تجيب عن أسئلة الركن</small></div><button class="gx" id="gX" aria-label="إغلاق">×</button></div>
+<button class="gfab" id="gOpen" aria-label="اسألوا مِداد"><span class="gav"><svg viewBox="126 66 100 130" aria-hidden="true"><use href="#mdHead"/></svg></span><span class="gtx">اسألوا مِداد</span></button>
+<div class="gpn" id="gPn" role="dialog" aria-label="مِداد، مساعدة الركن" hidden>
+  <div class="ghd"><span class="gav"><svg viewBox="126 66 100 130" aria-hidden="true"><use href="#mdHead"/></svg></span><div><b>مِداد</b><small>مساعدة الركن الذكية</small></div><button class="gx" id="gX" aria-label="إغلاق">×</button></div>
   <div class="gms" id="gMs" aria-live="polite"></div>
   <div class="gch" id="gCh"></div>
   <form class="gfm" id="gFm"><input id="gIn" placeholder="اكتبوا سؤالًا عن الحروف والنقط…" aria-label="سؤال لمِداد" autocomplete="off"><button class="btn pri" type="submit">إرسال</button></form>
 </div>
 <div class="bdg" id="bdg" role="dialog" aria-label="الإنجازات" hidden>
-  <div class="bpn"><div class="ghd"><span class="gav">★</span><div><b>إنجازات الرحلة</b><small id="bSum"></small></div><button class="gx" id="bX" aria-label="إغلاق">×</button></div><div class="bgrid" id="bGrid"></div></div>
+  <div class="bpn"><div class="ghd"><span class="gav">★</span><div><b>إنجازات الرحلة</b><small id="bSum"></small></div><button class="gx" id="bX" aria-label="إغلاق">×</button></div><div class="stamps" id="bStamps"></div><div class="bgrid" id="bGrid"></div></div>
 </div>
 <div class="toast" id="toast" aria-live="polite"></div>
+<div class="warp" id="warp" aria-hidden="true"><div class="wv"></div><div class="wv w2"></div><div class="wt"><small id="wK"></small><b id="wE"></b><span id="wT"></span></div></div>
 <nav class="nav" aria-label="التنقل بين المحطات">
   <button class="btn" id="prev">السابق</button>
   <div class="pos" id="pos"></div>
@@ -1044,7 +1130,9 @@ $('#idxList').innerHTML = ST.map((s, i) => `<li><a href="#${s[0]}" data-i="${i}"
 function show(i, dir) {
   i = Math.max(0, Math.min(ST.length - 1, i));
   const back = dir === undefined ? i < cur : dir < 0;
-  cur = i; document.body.dataset.pg = ST[i][0];
+  const fromI = cur; cur = i; document.body.dataset.pg = ST[i][0];
+  if (window.__booted && fromI !== i && window.__warp) window.__warp(i);
+  if (window.__visit) window.__visit(ST[i][0]);
   $$('.st').forEach(s => s.classList.remove('on', 'back'));
   const el = document.getElementById(ST[i][0]);
   el.classList.add('on'); if (back) el.classList.add('back');
@@ -1058,6 +1146,7 @@ function show(i, dir) {
   window.scrollTo({ top: 0 });
   requestAnimationFrame(() => placeAbu(el));
   if (ST[i][0] === 'arabic' && window.__facts) window.__facts();
+  if (ST[i][0] === 'welcome' && window.__map) requestAnimationFrame(window.__map);
   if (window.__hero) { if (ST[i][0] === 'welcome') requestAnimationFrame(() => { window.__hero.build(); window.__hero.start(); }); else window.__hero.stop(); }
 }
 const fromHash = () => { const h = location.hash.slice(1); const i = ST.findIndex(s => s[0] === h); show(i < 0 ? 0 : i); };
@@ -1548,7 +1637,61 @@ $('#gOpen').onclick = () => { const p = $('#gPn'); p.hidden = !p.hidden; if (!p.
 $('#mdHero').onclick = () => { if ($('#gPn').hidden) $('#gOpen').click(); };
 $('#gX').onclick = () => { $('#gPn').hidden = true; };
 
-fromHash();
+/* الرحلة */
+const ERA = { welcome: ['نقطة الانطلاق', 'على ضفاف الحرف'], s1: ['568–645م', 'رقّ مخطوط برمنغهام'], s2: ['القرن الأول الهجري', 'قراءة بلا نقط'], s3: ['22هـ · 643م', 'أقدم نقط مؤرّخ'], s4: ['نحو 69هـ · 688م', 'البصرة'], s5: ['نحو 170هـ · 786م', 'البصرة'], arabic: ['اليوم', 'لغة أكثر من 400 مليون'], alam: ['عبر القرون', 'أعلام خدموا العربية'], said: ['أصوات وأقوال', 'قالوا وقلنا'], quiz: ['المحطة الأخيرة', 'اختبار الرحلة'], sources: ['المراجع', 'مصادر الركن'] };
+const JN = ['s1', 's2', 's3', 's4', 's5', 'arabic', 'alam', 'said', 'quiz'];
+const JC = ['#12A39A', '#F08A24', '#3B74F2', '#E5484D', '#7B61FF', '#2E8BD8', '#C99A2E', '#D93A3A', '#1F9D63'];
+const JI = ['۱', '۲', '۳', '٤', '٥', '٦', '٧', '٨', '؟'];
+let VIS = []; try { VIS = JSON.parse(localStorage.getItem('harf-trip') || '[]'); } catch (e) {}
+const saveV = () => { try { localStorage.setItem('harf-trip', JSON.stringify(VIS)); } catch (e) {} };
+const nodeState = k => VIS.includes(JN[k]) ? 'done' : (k === 0 || VIS.includes(JN[k - 1])) ? 'open' : 'lock';
+const curNode = () => { const k = JN.findIndex((id, k) => nodeState(k) !== 'done'); return k < 0 ? JN.length - 1 : k; };
+window.__visit = id => {
+  const k = JN.indexOf(id); if (k < 0 || VIS.includes(id)) return;
+  VIS.push(id); saveV(); if (window.__booted) setTimeout(() => toast(`خُتم جواز الرحلة: ${ST.find(s => s[0] === id)[2]}`), 1200);
+  drawStamps(); updCTA();
+};
+function updCTA() { const b = $('[data-go="s1"], [data-go].jgo'); if (!b) return; b.classList.add('jgo'); if (VIS.length && VIS.length < JN.length) { b.dataset.go = JN[curNode()]; b.textContent = 'تابعوا الرحلة'; } else { b.dataset.go = 's1'; b.textContent = VIS.length ? 'أعيدوا الرحلة' : 'ابدأ الرحلة'; } }
+function drawStamps() { const el = $('#bStamps'); if (!el) return; el.innerHTML = '<h4>أختام الرحلة</h4><div>' + JN.map((id, k) => `<span class="stp ${VIS.includes(id) ? 'on' : ''}" style="--c:${JC[k]}"><i>${JI[k]}</i><small>${ST.find(s => s[0] === id)[2]}</small></span>`).join('') + '</div>'; }
+window.__map = function () {
+  const box = $('#jmap'); if (!box || !box.offsetWidth) return;
+  const W = box.offsetWidth, cols = W >= 980 ? 5 : W >= 640 ? 3 : 2, rowH = W >= 640 ? 190 : 175, m = W >= 640 ? 110 : 82, top = 70;
+  const P = JN.map((id, k) => { const r = Math.floor(k / cols), c = k % cols, rtl = r % 2 === 0; const t = cols === 1 ? .5 : c / (cols - 1); const x = rtl ? W - m - t * (W - 2 * m) : m + t * (W - 2 * m); return { x, y: top + r * rowH + (cols === 2 ? (c ? 40 : 0) : 0) }; });
+  const H = top + Math.ceil(JN.length / cols) * rowH; box.style.height = H + 'px';
+  let d = `M${P[0].x} ${P[0].y}`; const segL = [0];
+  const tmp = document.createElementNS('http://www.w3.org/2000/svg', 'path'); $('#jsvg').appendChild(tmp);
+  for (let k = 1; k < P.length; k++) { const a = P[k - 1], b = P[k];
+    if (Math.abs(a.y - b.y) < 60) { const dx = (b.x - a.x) / 3; d += ` C${a.x + dx} ${a.y - 34} ${a.x + 2 * dx} ${b.y + 34} ${b.x} ${b.y}`; }
+    else { const o = a.x > W / 2 ? 1 : -1, ex = Math.min(m - 14, 90) * o; d += ` C${a.x + ex * 1.6} ${a.y} ${b.x + ex * 1.6} ${b.y} ${b.x} ${b.y}`; }
+    tmp.setAttribute('d', d); segL.push(tmp.getTotalLength()); }
+  tmp.remove();
+  const svg = $('#jsvg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  const jb = svg.querySelector('.jb'), jp = svg.querySelector('.jp'); jb.setAttribute('d', d); jp.setAttribute('d', d);
+  const L = segL[segL.length - 1], ci = curNode(), reach = VIS.length >= JN.length ? L : segL[ci];
+  jp.style.strokeDasharray = L; jp.style.strokeDashoffset = L; requestAnimationFrame(() => requestAnimationFrame(() => { jp.style.strokeDashoffset = L - reach; }));
+  box.querySelectorAll('.jn,.jme').forEach(n => n.remove());
+  JN.forEach((id, k) => { const st = nodeState(k), s = ST.find(x => x[0] === id); const b = document.createElement('button'); b.type = 'button';
+    b.className = `jn ${st}${k === ci && VIS.length < JN.length ? ' cur' : ''}`; b.style.cssText = `left:${P[k].x}px;top:${P[k].y}px;--c:${JC[k]};--d:${k * 70}ms`;
+    b.innerHTML = `<i>${st === 'lock' ? '<svg viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 0110 0v3M6 11h12v9H6z" fill="none" stroke="currentColor" stroke-width="2"/></svg>' : JI[k]}</i><b>${s[2]}</b><small>${ERA[id][0]}</small>`;
+    b.setAttribute('aria-label', `${s[1]}: ${s[2]}، ${st === 'done' ? 'تمت زيارتها' : st === 'lock' ? 'مقفلة' : 'متاحة'}`);
+    b.onclick = () => { if (st === 'lock') { toast('تُفتح هذه المحطة بعد الوصول إلى ما قبلها'); const c = box.querySelector('.jn.cur'); if (c) { c.classList.remove('nudge'); void c.offsetWidth; c.classList.add('nudge'); } return; } show(ST.findIndex(x => x[0] === id), 1); };
+    box.appendChild(b); });
+  if (VIS.length < JN.length) { const me = document.createElement('span'); me.className = 'jme'; me.style.cssText = `left:${P[ci].x}px;top:${P[ci].y}px`; me.innerHTML = `<svg viewBox="126 66 100 130"><use href="#mdHead"/></svg><em>أنتم هنا</em>`; box.appendChild(me); }
+  $('#jstat').textContent = VIS.length >= JN.length ? 'اكتملت الرحلة: خُتمت المحطات التسع كلها.' : `خُتمت ${VIS.length} من ${JN.length} محطات`;
+};
+$('#jReset').onclick = () => { VIS = []; saveV(); drawStamps(); updCTA(); window.__map(); toast('بدأت رحلة جديدة'); };
+let jrT; window.addEventListener('resize', () => { clearTimeout(jrT); jrT = setTimeout(() => { if (cur === 0) window.__map(); }, 150); });
+/* الانتقال عبر الزمن */
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+window.__warp = i => { if (RM) return; const id = ST[i][0], w = $('#warp'); $('#wK').textContent = ST[i][1]; $('#wE').textContent = ERA[id][0]; $('#wT').textContent = ST[i][2];
+  w.classList.remove('on', 'off'); void w.offsetWidth; w.classList.add('on'); clearTimeout(w._t); w._t = setTimeout(() => { w.classList.add('off'); setTimeout(() => w.classList.remove('on', 'off'), 450); }, 950); };
+/* الوجهة التالية */
+ST.forEach((s, i) => { if (i === 0 || i >= ST.length - 1) return; const sec = document.getElementById(s[0]); const n = ST[i + 1];
+  const d = document.createElement('div'); d.className = 'nxt'; d.innerHTML = `<div class="nxi"><small>الوجهة التالية في الرحلة</small><b>${n[2]}</b><span>${ERA[n[0]][0]} · ${ERA[n[0]][1]}</span></div><button class="btn pri" type="button">انطلقوا إلى ${n[1]}</button>`;
+  d.querySelector('button').onclick = () => show(i + 1, 1); sec.appendChild(d); });
+drawStamps(); updCTA();
+
+fromHash(); window.__booted = true; updCTA();
 }
 </script>
 </body>
