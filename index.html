@@ -498,6 +498,73 @@ li::marker{color:var(--gold)}
 .say.on{background:var(--gold);color:var(--lap)}
 @media(max-width:560px){.say{position:static;margin-top:8px}.sh{flex-wrap:wrap}.xpb b{font-size:13px}}
 
+/* ===== ألوان مبهجة: شتاء نهاري وشفق ===== */
+:root{--lap:#2447C9;--lap2:#3366EE;--lap3:#5B9DFF;--rose:#FF6FA0;--lav:#7C5CFF;--bg:#F5F8FF;--line:#E3E9F7;
+--grad:linear-gradient(100deg,#2F5BEA 0%,#4F7BFF 45%,#7C5CFF 100%)}
+body{background:radial-gradient(60% 40% at 100% 0%,rgba(255,111,160,.07),transparent 70%),radial-gradient(50% 40% at 0% 30%,rgba(124,92,255,.07),transparent 70%),var(--bg)}
+.top{background:var(--grad);border-bottom:0;box-shadow:0 8px 26px rgba(47,91,234,.25)}
+.top::after{filter:drop-shadow(0 2px 2px rgba(47,91,234,.25))}
+.brand small{color:#E6ECFF}
+.nav{background:rgba(255,255,255,.88);border:1px solid #DCE4FA;color:var(--ink);box-shadow:0 18px 40px rgba(47,91,234,.2)}
+.sh{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1200V14C1150 26 1110 10 1060 20S960 34 900 18 800 6 740 22 640 32 580 16 470 6 410 22 300 30 240 14 130 8 70 24 20 18 0 12Z' fill='%23fff'/%3E%3C/svg%3E"),radial-gradient(70% 120% at 0% 100%,rgba(255,111,160,.45),transparent 60%),linear-gradient(120deg,#5B9DFF 0%,#3366EE 45%,#6A4CF0 100%);box-shadow:0 24px 50px rgba(51,102,238,.28)}
+.btn.pri,.btn[aria-pressed=true]{background:var(--grad);border-color:transparent;box-shadow:0 10px 24px rgba(51,102,238,.3)}
+.btn.gold{color:#2A2050}
+
+/* الواجهة */
+.stage{background:
+  radial-gradient(45% 40% at 12% 18%,rgba(255,140,190,.55),transparent 70%),
+  radial-gradient(40% 45% at 88% 22%,rgba(160,130,255,.55),transparent 70%),
+  radial-gradient(60% 30% at 50% 0%,rgba(120,220,255,.45),transparent 70%),
+  linear-gradient(180deg,#3A6BF0 0%,#4F8BFF 38%,#8EC5FF 72%,#DCEEFF 100%)}
+.stage::before{opacity:.1}
+.stage .moon{display:none}
+.stage::after{display:block;content:"";position:absolute;inset:-20% -10% auto;height:70%;z-index:-1;background:conic-gradient(from 200deg at 50% 0%,transparent,rgba(255,255,255,.22),transparent 20%,rgba(255,180,220,.25),transparent 40%);filter:blur(30px);animation:aur 14s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translateX(6%) skewX(-6deg)}}
+.hello{color:#FFF3C9;text-shadow:0 2px 12px rgba(30,50,160,.35)}
+.ttl.pc span{background:linear-gradient(180deg,#FFFFFF 0%,#FFF6D6 55%,#FFD97A 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 8px 26px rgba(25,45,150,.5))}
+.ttl{text-shadow:0 10px 40px rgba(25,45,150,.4)}
+.sub{color:#fff;text-shadow:0 2px 14px rgba(25,45,150,.45)}
+.ask{background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);color:var(--ink);box-shadow:0 20px 40px rgba(30,60,170,.18)}
+.ask b{color:var(--lav)}
+.ribbon{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.55)}
+.dwhy{color:#1E2A5A}
+.dwhy summary{color:#1E2A5A;border-bottom-color:rgba(36,71,201,.6);background:rgba(255,255,255,.7);padding:4px 14px;border-radius:999px}
+.dwhy p{background:rgba(255,255,255,.85)}
+.btn.ghost{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.7)}
+.hint{color:rgba(30,42,90,.55)}
+
+/* مِداد */
+.mdx{position:absolute;z-index:2;inset-inline-end:clamp(10px,3vw,60px);bottom:clamp(40px,8vh,90px);background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;cursor:pointer;pointer-events:auto}
+.mdg{width:clamp(170px,17vw,270px);height:auto;filter:drop-shadow(0 18px 24px rgba(25,45,150,.25));animation:flt 4.5s ease-in-out infinite;overflow:visible}
+@keyframes flt{50%{transform:translateY(-10px)}}
+.mdb{position:relative;max-width:230px;background:#fff;color:var(--ink);border-radius:20px;padding:10px 14px;font-size:14.5px;line-height:1.7;box-shadow:0 14px 30px rgba(30,60,170,.2);margin-bottom:8px;text-align:start;animation:pop .6s 1.2s both}
+.mdb b{color:var(--rose);font-family:Amiri,serif;font-size:1.2em}
+.mdb::after{content:"";position:absolute;bottom:-9px;inset-inline-start:46%;border:10px solid transparent;border-top-color:#fff;border-bottom:0}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.9)}}
+.md-eyes{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.md-pen{transform-box:view-box;transform-origin:236px 180px;animation:wave 3s ease-in-out infinite}
+@keyframes wave{50%{transform:rotate(-7deg)}}
+.md-spark{transform-box:fill-box;transform-origin:center;animation:spk 1.6s ease-in-out infinite}
+@keyframes spk{50%{transform:scale(.55) rotate(45deg);opacity:.7}}
+.mdx:hover .mdg{filter:drop-shadow(0 18px 24px rgba(25,45,150,.25)) brightness(1.05)}
+.mdx:focus-visible{outline-offset:6px}
+@media(max-width:1180px){.mdx{position:relative;inset:auto;flex-direction:row-reverse;gap:10px;margin:22px auto 0;justify-content:center}.mdg{width:120px}.mdb{margin:0}.mdb::after{bottom:auto;top:45%;inset-inline-start:auto;inset-inline-end:-9px;border:9px solid transparent;border-inline-start-color:#fff;border-inline-end:0}.stz{padding-bottom:20px}}
+@media(max-width:1180px){.stage{display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:clamp(70px,11vh,120px)}}
+/* أيقونة مِداد في المحادثة */
+.gav{background:linear-gradient(180deg,#FFE3EE,#FFC6DA);padding:0;overflow:hidden;animation:none}
+.gav svg{width:100%;height:100%;display:block;transform:translateY(3px) scale(1.08)}
+.gfab{background:var(--grad);border-color:rgba(255,255,255,.6)}
+.ghd{background:var(--grad)}
+.ghd b{color:#fff}
+.gm.me{background:var(--grad)}
+.tq{background:radial-gradient(90% 120% at 0% 100%,rgba(255,111,160,.4),transparent 60%),linear-gradient(130deg,#4F7BFF,#6A4CF0)}
+.sh{background-size:100% 26px,auto,auto;background-position:top,center,center;background-repeat:no-repeat}
+.nav #prev{background:#F1F5FF;border-color:#D6E0FA;color:var(--lap)}
+.nav .pos{color:var(--mute)}
+body[data-pg=welcome] .gfab{display:none}
+.stage .btn.ghost{background:rgba(36,71,201,.45);border-color:rgba(255,255,255,.75);color:#fff}
+
 </style>
 </head>
 <body>
@@ -541,6 +608,37 @@ li::marker{color:var(--gold)}
       <div class="row ctas"><button class="btn gold" data-go="s1">ابدأ الرحلة</button><button class="btn ghost" id="toRiver">نهر الزمن</button></div>
       <details class="dwhy"><summary>لماذا 18 ديسمبر؟</summary><p>في 18 ديسمبر 1973 أصدرت الجمعية العامة للأمم المتحدة القرار 3190 الذي أدرج العربية ضمن اللغات الرسمية ولغات العمل في الأمم المتحدة، ويُحتفل بهذا اليوم كل عام منذ 2012. ويتحدث العربية يوميًا أكثر من 400 مليون نسمة. وموضوع عام 2026 بحسب اليونسكو: «اللغة العربية والتنوع الثقافي: احتفاءً بالحوار والتفاهم المتبادل» (ترجمة).</p></details>
     </div>
+<button class="mdx" id="mdHero" type="button" aria-label="مِداد، رفيقة الرحلة: اضغطوا لطرح سؤال">
+      <span class="mdb">أنا <b>مِداد</b>، رفيقتكم في رحلة الحرف. عندكم سؤال؟ اضغطوا عليّ.</span>
+      <svg class="mdg" viewBox="40 20 270 400" aria-hidden="true">
+       <ellipse cx="150" cy="406" rx="92" ry="11" fill="rgba(25,45,140,.22)"/>
+       <ellipse cx="126" cy="401" rx="20" ry="9" fill="#2A2F5A"/><ellipse cx="174" cy="401" rx="20" ry="9" fill="#2A2F5A"/>
+       <path d="M70 398c4-80 18-148 40-176q40-17 80 0c22 28 36 96 40 176z" fill="#FF7FA8"/>
+       <path d="M70 398c1-10 2-18 3-26h154c1 8 2 16 3 26z" fill="#EE5F8E"/>
+       <path d="M150 232v164" stroke="#EE5F8E" stroke-width="3"/>
+       <circle cx="162" cy="272" r="5" fill="#fff"/><circle cx="162" cy="306" r="5" fill="#fff"/><circle cx="162" cy="340" r="5" fill="#fff"/>
+       <path d="M112 228c-20 22-28 62-24 92h18c0-30 6-58 18-76z" fill="#EE5F8E"/><circle cx="97" cy="326" r="12" fill="#F7CDAA"/>
+       <g class="md-pen"><g transform="translate(236 178) rotate(22)"><rect x="-6" y="-112" width="12" height="132" rx="5" fill="#E9B949"/><rect x="-6" y="-34" width="12" height="8" fill="#C9922E"/><path d="M-6-112L0-136L6-112z" fill="#3A2A1A"/></g>
+        <g class="md-spark" transform="translate(287 50)"><path d="M0-14L3.5-3.5L14 0L3.5 3.5L0 14L-3.5 3.5L-14 0L-3.5-3.5z" fill="#FFE27A"/><circle r="4" fill="#fff"/></g></g>
+       <path d="M188 228c27 8 48-14 56-42l-18-8c-6 22-20 36-40 34z" fill="#EE5F8E"/><circle cx="236" cy="180" r="13" fill="#F7CDAA"/>
+       <g id="mdHead">
+ <path d="M150 60C96 60 76 106 78 150c2 50 24 78 72 84 48-6 70-34 72-84 2-44-18-90-72-90z" fill="#2F55D4"/>
+ <path d="M150 60c-30 0-52 14-63 36 20-16 40-22 63-22s43 6 63 22c-11-22-33-36-63-36z" fill="#4A74F0"/>
+ <ellipse cx="150" cy="150" rx="53" ry="57" fill="#4A74F0"/>
+ <ellipse cx="150" cy="152" rx="46" ry="50" fill="#F7CDAA"/>
+ <path d="M104 140c4-34 22-50 46-50s42 16 46 50c-10-18-26-28-46-28s-36 10-46 28z" fill="#2F55D4"/>
+ <path d="M122 134q10-6 20-1M158 133q10-5 20 1" stroke="#5A3A2E" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+ <g class="md-eyes"><ellipse cx="132" cy="152" rx="6.8" ry="9" fill="#1B2350"/><ellipse cx="168" cy="152" rx="6.8" ry="9" fill="#1B2350"/><circle cx="134.5" cy="148" r="2.4" fill="#fff"/><circle cx="170.5" cy="148" r="2.4" fill="#fff"/></g>
+ <ellipse cx="119" cy="170" rx="9" ry="5.5" fill="#FF8FA3" opacity=".6"/><ellipse cx="181" cy="170" rx="9" ry="5.5" fill="#FF8FA3" opacity=".6"/>
+ <path d="M149 160q-3 7 3 8" stroke="#D99876" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+ <path d="M138 177q12 14 24 0q-12 5-24 0z" fill="#C94A63"/>
+</g>
+       <path d="M96 210q54 30 108 0l4 24q-58 32-116 0z" fill="#FFC94D"/>
+       <path d="M166 236l24-2 6 70-24 2z" fill="#FFC94D"/>
+       <path d="M168 258l24-2M169 280l24-2" stroke="#FF6B8A" stroke-width="5"/>
+       <path d="M172 306v8M178 305v9M184 305v8M190 304v8" stroke="#FFC94D" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </button>
     <div class="hint" aria-hidden="true">حرّكوا المؤشر فوق النقاط</div>
     <span class="moon" aria-hidden="true"></span>
     <svg class="drift" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C160 60 300 120 460 90 S760 30 920 80 S1240 140 1440 70 V200 H0Z" fill="#DCE9F8" opacity=".14"/><path d="M0 140 C200 100 340 160 540 128 S860 90 1040 126 S1320 150 1440 118 V200 H0Z" fill="#EAF2FC" opacity=".3"/><path d="M0 170 C180 146 320 184 520 164 S880 136 1060 160 S1300 182 1440 160 V200 H0Z" fill="var(--bg)"/></svg>
@@ -891,12 +989,12 @@ li::marker{color:var(--gold)}
 </main>
 
 
-<button class="gfab" id="gOpen" aria-label="المرشد الذكي"><span class="gav">ح</span><span class="gtx">اسأل المرشد</span></button>
-<div class="gpn" id="gPn" role="dialog" aria-label="المرشد الذكي" hidden>
-  <div class="ghd"><span class="gav">ح</span><div><b>مرشد الحرف</b><small>يجيب عن أسئلة الرحلة</small></div><button class="gx" id="gX" aria-label="إغلاق">×</button></div>
+<button class="gfab" id="gOpen" aria-label="اسألوا مِداد"><span class="gav"><svg viewBox="76 56 148 184" aria-hidden="true"><use href="#mdHead"/></svg></span><span class="gtx">اسألوا مِداد</span></button>
+<div class="gpn" id="gPn" role="dialog" aria-label="مِداد، رفيقة الرحلة" hidden>
+  <div class="ghd"><span class="gav"><svg viewBox="76 56 148 184" aria-hidden="true"><use href="#mdHead"/></svg></span><div><b>مِداد</b><small>رفيقة الرحلة، تجيب عن أسئلة الركن</small></div><button class="gx" id="gX" aria-label="إغلاق">×</button></div>
   <div class="gms" id="gMs" aria-live="polite"></div>
   <div class="gch" id="gCh"></div>
-  <form class="gfm" id="gFm"><input id="gIn" placeholder="اكتبوا سؤالًا عن الحروف والنقط…" aria-label="سؤال للمرشد" autocomplete="off"><button class="btn pri" type="submit">إرسال</button></form>
+  <form class="gfm" id="gFm"><input id="gIn" placeholder="اكتبوا سؤالًا عن الحروف والنقط…" aria-label="سؤال لمِداد" autocomplete="off"><button class="btn pri" type="submit">إرسال</button></form>
 </div>
 <div class="bdg" id="bdg" role="dialog" aria-label="الإنجازات" hidden>
   <div class="bpn"><div class="ghd"><span class="gav">★</span><div><b>إنجازات الرحلة</b><small id="bSum"></small></div><button class="gx" id="bX" aria-label="إغلاق">×</button></div><div class="bgrid" id="bGrid"></div></div>
@@ -946,7 +1044,7 @@ $('#idxList').innerHTML = ST.map((s, i) => `<li><a href="#${s[0]}" data-i="${i}"
 function show(i, dir) {
   i = Math.max(0, Math.min(ST.length - 1, i));
   const back = dir === undefined ? i < cur : dir < 0;
-  cur = i;
+  cur = i; document.body.dataset.pg = ST[i][0];
   $$('.st').forEach(s => s.classList.remove('on', 'back'));
   const el = document.getElementById(ST[i][0]);
   el.classList.add('on'); if (back) el.classList.add('back');
@@ -1298,7 +1396,7 @@ drawWall();
   const cv = $('#pcv'), stage = $('#day'), ttl = $('.ttl'), span = ttl.querySelector('span');
   const cx = cv.getContext('2d'); const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let P = [], S = [], W = 0, H = 0, dpr = 1, mx = -1e4, my = -1e4, run = false, built = false, solid = false, pa = 1, t0 = 0, TB = null;
-  const COLS = ['#F6DFA0', '#E2B95B', '#F2CF7E', '#FFFFFF', '#E2B95B'];
+  const COLS = ['#FFFFFF', '#FFF3C9', '#FFE08A', '#FFFFFF', '#FFD36B'];
   function build() {
     const r = stage.getBoundingClientRect(); if (!r.width) return;
     dpr = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height;
@@ -1370,7 +1468,7 @@ const BADGES = {
   morph: ['قارئ الرسم', 'تتبّع تحوّل الكلمة إلى الحركات'], ctx: ['محقق السياق', 'كشف كيف يحسم السياق القراءة'], scene: ['شاهد المشهد', 'أكمل مشهد «حرف واحد ومصير»'],
   dots: ['صانع النقط', 'بدّل النقط على الحروف المتشابهة'], lab: ['مختبر الأسماء', 'حوّل كلمة إلى رسمٍ بلا نقط'], abu: ['نقط أبي الأسود', 'جرّب مواضع النقط الثلاثة'],
   kh: ['علامات الخليل', 'قارن النقط الملوّنة بعلامات الحركات'], root: ['عائلة الجذر', 'استكشف ثلاثة جذور'], alam: ['رفيق الأعلام', 'قلب أربع بطاقات من الأعلام'],
-  think: ['المفكّر الناقد', 'فتح ثلاثة أسئلة للتفكير'], quiz: ['المتقن', 'أحرز 7 من 8 أو أكثر في الاختبار'], guide: ['محاور المرشد', 'سأل المرشد الذكي']
+  think: ['المفكّر الناقد', 'فتح ثلاثة أسئلة للتفكير'], quiz: ['المتقن', 'أحرز 7 من 8 أو أكثر في الاختبار'], guide: ['صديق مِداد', 'طرح سؤالًا على مِداد']
 };
 let GOT = {}; try { GOT = JSON.parse(localStorage.getItem('harf-badges') || '{}'); } catch (e) {}
 const CNT = {};
@@ -1446,7 +1544,8 @@ const ask = q => { gSay('me', q); award('guide'); const a = answer(q); setTimeou
 $('#gCh').innerHTML = SUG.map(t => `<button type="button">${t}</button>`).join('');
 $('#gCh').onclick = e => { const b = e.target.closest('button'); if (b) ask(b.textContent); };
 $('#gFm').onsubmit = e => { e.preventDefault(); const v = $('#gIn').value.trim(); if (v) { ask(v); $('#gIn').value = ''; } };
-$('#gOpen').onclick = () => { const p = $('#gPn'); p.hidden = !p.hidden; if (!p.hidden) { if (!$('#gMs').children.length) gSay('bot', 'أهلًا بكم. أنا مرشد الحرف، أجيب عن أسئلة الرحلة: النقط، والحركات، والأعلام، والمخطوطات، واليوم العالمي للغة العربية.'); $('#gIn').focus(); } };
+$('#gOpen').onclick = () => { const p = $('#gPn'); p.hidden = !p.hidden; if (!p.hidden) { if (!$('#gMs').children.length) gSay('bot', 'أهلًا بكم، أنا مِداد. اسمي من الحبر الذي كُتبت به الحروف، وأجيب عن أسئلة الرحلة: النقط، والحركات، والأعلام، والمخطوطات، واليوم العالمي للغة العربية.'); $('#gIn').focus(); } };
+$('#mdHero').onclick = () => { if ($('#gPn').hidden) $('#gOpen').click(); };
 $('#gX').onclick = () => { $('#gPn').hidden = true; };
 
 fromHash();
